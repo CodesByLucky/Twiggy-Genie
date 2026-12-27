@@ -2,13 +2,21 @@ import { useEffect, useRef, useState } from 'react';
 import { ArrowUpRight, Check, ChevronDown, Plus } from 'lucide-react';
 import { api, errorMessage } from '../api';
 import { rupees } from '../data';
-import type { Cart, Suggestion } from '../types';
+import type { Cart, Suggestion, ToolTrace } from '../types';
 import { MenuRow } from './MenuRow';
+import { ToolCalls } from './ToolCalls';
 import { Typing } from './Typing';
 import { VoiceInput } from './Voice';
 
 type Shared = { city: string; dishes: Suggestion[]; cart: Cart };
-type Reply = { message: string; dishes: Suggestion[]; cart: Cart; query: string; page: number };
+type Reply = {
+  trace?: ToolTrace[];
+  message: string;
+  dishes: Suggestion[];
+  cart: Cart;
+  query: string;
+  page: number;
+};
 
 export function GroupCart({ share }: { share: string }) {
   const [group, setGroup] = useState<Shared>();
@@ -18,7 +26,9 @@ export function GroupCart({ share }: { share: string }) {
   const [menu, setMenu] = useState<Suggestion[]>([]);
   const [more, setMore] = useState(false);
   const [expanded, setExpanded] = useState(false);
-  const [history, setHistory] = useState<{ question: string; answer: string }[]>([]);
+  const [history, setHistory] = useState<
+    { question: string; answer: string; trace?: ToolTrace[] }[]
+  >([]);
   const [reply, setReply] = useState<Reply>();
   const [asking, setAsking] = useState(false);
   const [working, setWorking] = useState(false);
@@ -83,7 +93,7 @@ export function GroupCart({ share }: { share: string }) {
         },
       });
       pendingChat.current = null;
-      setHistory((items) => [...items, { question, answer: result.message }]);
+      setHistory((items) => [...items, { question, answer: result.message, trace: result.trace }]);
       setReply(result);
       setGroup((previous) => previous && { ...previous, cart: result.cart });
       setDraft('');
@@ -162,11 +172,12 @@ export function GroupCart({ share }: { share: string }) {
                 when you’re ready.
               </p>
               <div role="log" ref={log} className="guest-history">
-                {history.map(({ question, answer }, index) => (
+                {history.map(({ question, answer, trace }, index) => (
                   <div key={index}>
                     <p>{question}</p>
                     <strong>Genie</strong>
                     <p>{answer}</p>
+                    <ToolCalls trace={trace} />
                   </div>
                 ))}
               </div>

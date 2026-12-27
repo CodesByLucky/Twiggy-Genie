@@ -343,3 +343,18 @@ for (const width of [390, 1440]) {
     await page.locator('.suggestions').screenshot({ path: '../.data/menu-' + width + '.png' });
   });
 }
+
+test('tool trace starts collapsed and can be opened by keyboard', async ({ page }) => {
+  await page.setViewportSize({ width: 1440, height: 1000 });
+  await fixture(page);
+  await page.locator('#concierge-request').fill('Find dinner');
+  await page.getByRole('button', { name: 'Ask Genie', exact: true }).click();
+  const trace = page.locator('.tool-trace').first();
+  await expect(trace.locator('summary')).toBeVisible();
+  await expect(trace).not.toHaveAttribute('open');
+  await expect(trace.getByRole('list')).toBeHidden();
+  await trace.locator('summary').focus();
+  await page.keyboard.press('Enter');
+  await expect(trace).toHaveAttribute('open', '');
+  await expect(trace.getByRole('list')).toContainText('search dishes');
+});

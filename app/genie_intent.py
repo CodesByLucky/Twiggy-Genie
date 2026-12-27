@@ -278,6 +278,8 @@ def interpret_local(message: str, dish_names: list[str]) -> Intent:
         r"\b(?:non[- ]?|not )veg", text
     ):
         intent.diet = intent.diet or "veg"
+    if re.search(r"\beggetarian\b", text):
+        intent.diet = "eggetarian"
     intent.allergens = _excluded_allergens(text)
     budget = re.search(
         r"\b(?:under|below|up to|max(?:imum)?|budget(?: of)?|within)\s*₹?\s*(\d{1,6})(?!\d)(?!\s*(?:mins?|minutes?)\b)",

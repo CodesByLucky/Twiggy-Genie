@@ -34,7 +34,48 @@ FastAPI routes and typed request models define the API boundary. SQLAlchemy mana
 
 Catalogue search considers only open restaurants and applies saved diet and allergens in addition to explicit search filters. Direct menu lookup returns the full menu for an ID, including the restaurant's availability. The order service checks eligibility again on every cart addition, preview and placement. Restaurant descriptions are stored from the seed and excluded from API responses. A cart can contain multiple restaurants in the user's city. Each restaurant's delivery estimate adds straight-line travel at 20 km/h to its longest dish preparation time. Restaurants deliver in parallel, and the complete order ETA is the maximum of those estimates. Checkout persists each restaurant estimate and each line's restaurant identity. The local flow uses explicitly supplied coordinates.
 
-## Checkout
+## Data model
+
+| Table | Key and purpose |
+| --- | --- |
+| `users` | UUID primary key, unique email, password hash, delivery profile, diet, allergens, budget and profile revision. |
+| `auth_sessions` | Hashed-token primary key, user foreign key and expiry. Raw bearer tokens are not stored. |
+| `restaurants` | Original catalogue ID, city, cuisine, coordinates and availability. |
+| `dishes` | Original catalogue ID and restaurant foreign key, dietary tags, allergens, price, preparation time and rating. |
+| `carts` | User ID primary/foreign key, revision and request-specific constraints. |
+| `cart_lines` | Composite user/dish key and quantity. |
+| `checkout_confirmations` | Confirmation ID, owner, cart revision, validated snapshot, expiry and consumption flag. |
+| `orders` | Order ID, owner, immutable commerce snapshot, placement and cancellation times. |
+| `genie_conversations` | Conversation ID, owner, structured state and expiring active-turn lease. Reserved group IDs store hashed guest grants, expiry, mutation receipts and Done signals. |
+
+```mermaid
+erDiagram
+    users ||--o{ auth_sessions : owns
+    users ||--o| carts : owns
+    carts ||--o{ cart_lines : contains
+    restaurants ||--o{ dishes : offers
+    dishes ||--o{ cart_lines : selected
+    users ||--o{ checkout_confirmations : approves
+    users ||--o{ orders : places
+    users ||--o{ genie_conversations : owns
+```
+
+An eggetarian account admits `veg` and `egg` dishes and excludes `nonveg`. Saved and request-specific diet restrictions are intersected, and allergen exclusions apply independently. Existing PostgreSQL and SQLite installations must expand the users diet constraint with `python -m app.migrate`. The idempotent migration preserves existing accounts and sessions. Local setup invokes it automatically.
+
+## Engineering trade-offs
+
+- Shared commerce functions keep REST, main MCP and guest MCP validation consistent. Per-user locks serialize cart mutation and checkout, which prioritizes correctness over concurrent writes to one cart.
+- PostgreSQL provides durable hosted storage and row-level locking. SQLite simplifies local setup and serializes writers. Its CHECK-constraint migration rebuilds only the users table within a transaction and checks foreign-key integrity.
+- Loopback ASGI uses the real MCP protocol and authentication while avoiding external self-HTTP latency in serverless hosting. Guests have a separate internal server with a small allowlist and an active-group check on every call.
+- Server-controlled consent prevents a model from placing an order on its own. Exact cart buttons can use deterministic MCP calls. Conversational requests retain Gemini function calling and bounded fallback.
+- Group chat supports one additive dish operation per message, with request receipts preventing retries from adding duplicate servings. The host controls checkout and destructive cart edits.
+- Short SSE connections support serverless hosting. Group refresh checks run every five seconds while the host page is visible, so a guest update can take one interval to appear.
+- JSON snapshots preserve historical order pricing and quote validation. They are validated in application code and are less convenient for relational analytics.
+- Preference memory is based on repeated recent orders. Nutrition, cross-contact information and real courier data are unavailable. Weather uses city-centre coordinates and falls back to India-time suggestions.
+- Local worker cooldowns and capped provider attempts reduce accidental quota use. They do not guarantee a distributed daily quota ceiling across instances.
+- Browser speech depends on device support and browser services. Reduced motion and keyboard access are implemented and tested, with automated accessibility checks supplementing manual review.
+
+## Checkout flow
 
 ```mermaid
 sequenceDiagram
@@ -65,7 +106,7 @@ Genie uses Gemini function calling when configured. Clarification and explicit a
 
 ## Chat, tracking and shared carts
 
-The web app consumes authenticated SSE from POST /api/chat/stream. It displays model text deltas, tool starts and outcomes, and the final committed reply. The JSON POST /api/chat endpoint remains available for evaluators. The SSE agent reads Gemini's streamGenerateContent response, preserving signed model parts and sending only public text to the browser. If the stream retries, the browser clears partial text. The existing approval and mutation controls still govern the final state.
+The web app consumes authenticated SSE from POST /api/chat/stream. It displays model text deltas and the final committed reply. Completed tool calls are readable in collapsed, keyboard-accessible details in main and guest chat. SSE tool events remain available to API clients. The JSON POST /api/chat endpoint remains available for evaluators. The SSE agent reads Gemini's streamGenerateContent response, preserving signed model parts and sending only public text to the browser. If the stream retries, the browser clears partial text. The existing approval and mutation controls still govern the final state.
 
 GET /api/orders/{order_id}/events pushes changes observed from the simulated order clock and checks ownership and session validity. Short connections resume by reading the persisted order status. The React app inserts status changes into chat and applies them to the order panel.
 

@@ -11,6 +11,9 @@ DATA_DIR = Path(__file__).resolve().parents[1] / "twiggy_genie_v1"
 
 
 def initialize_database() -> None:
+    from app.migrate import upgrade_eggetarian
+
+    upgrade_eggetarian(engine)
     with engine.begin() as connection:
         schema = engine.get_execution_options().get("schema_translate_map", {}).get(None)
         if schema:

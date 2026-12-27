@@ -128,6 +128,8 @@ def dish_matches_diet(dish: Dish, diet: str) -> bool:
         return dish.veg_type == "veg" and dish.jain_friendly
     if diet == "veg":
         return dish.veg_type == "veg"
+    if diet == "eggetarian":
+        return dish.veg_type in {"veg", "egg"}
     return diet == "nonveg"
 
 

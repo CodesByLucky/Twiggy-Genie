@@ -1,4 +1,4 @@
-export type Diet = 'veg' | 'nonveg' | 'jain';
+export type Diet = 'veg' | 'nonveg' | 'jain' | 'eggetarian';
 
 export interface ProfileInput {
   city: string | null;

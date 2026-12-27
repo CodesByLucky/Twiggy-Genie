@@ -189,6 +189,7 @@ export function ProfileDialog({ profile, close, submit }: ProfileDialogProps) {
             <select id="profile-diet" name="diet" defaultValue={profile.diet}>
               <option value="nonveg">No restriction</option>
               <option value="veg">Vegetarian</option>
+              <option value="eggetarian">Eggetarian</option>
               <option value="jain">Jain</option>
             </select>
           </div>

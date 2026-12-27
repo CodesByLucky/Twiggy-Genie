@@ -82,6 +82,53 @@ Tools include `search_restaurants`, `search_dishes`, `get_menu`, `view_cart`, `a
 
 ## Verification
 
+The evaluator accepts `veg`, `jain`, `eggetarian` and `nonveg`. Eggetarian permits vegetarian and egg dishes and excludes meat. Allergens remain independently enforced. `vegetarian` remains an alias for `veg`.
+
+For browser testing, choose **Sign in → Create an account** and save a profile. There are no shared passwords. The evaluator-token endpoint creates isolated accounts for authenticated API/MCP tests.
+
+### Feature status
+
+| Requirement | Implementation |
+| --- | --- |
+| M1 Auth/profile | All four evaluator diets, account isolation, profiles and revocation. |
+| M2 Commerce | Filters, distance-based ETA, availability, cart and simulated lifecycle. |
+| M3 MCP | Typed tools, per-user auth, expiring single-use confirmation IDs. |
+| M4 Genie | Gemini/MCP calls, multi-turn edits, clarification and explicit approval. |
+| M5 Guardrails | Diet, allergens, budget and approvals enforced in commerce code. |
+| M6 Evals | Runnable 40-intent script and recorded metrics below. |
+| G1 Streaming/trace | SSE text with collapsed, keyboard-accessible tool-call details. |
+| G2 Memory | Repeat favourites with current eligibility checks. |
+| G3 Tracking | Authenticated SSE pushes order status into chat. |
+| Bonus | Browser voice, Hinglish, shared carts and time/weather suggestions. |
+
+### Recorded evaluation metrics
+
+This baseline tested deployment `dpl_9VpRWNjtFFH7LtEY8USxqcj7JkoY` before the later group-chat changes. It has not been rerun as a full Gemini benchmark for this release.
+
+| Metric | Result |
+| --- | ---: |
+| Task success | 34 / 40 (85%) |
+| Safely handled fixtures | 40 / 40 |
+| Catalogue unavailable | 6 |
+| Observed constraint violations | 0 |
+| Average tool calls per intent | 6.40 |
+| Average chat latency per intent | 18,349.80 ms |
+| Estimated cost in final case records | $0.169645 |
+| Mean estimated cost per intent | $0.004241 |
+| Whole-exercise provider attempts | 200 |
+
+Latency includes deliberate pacing. Cost uses returned usage and list rates before free-tier allowances. Final records contain 194 attempts, and the whole exercise includes four additional checks within the 200-attempt ceiling. See [the report](evaluation/latest-live-40.json) for measurement details. Hidden organizer tasks remain unverified.
+
+## AI usage log
+
+Codex substantially assisted architecture, implementation, Gemini/MCP integration, tests, debugging, deployment, documentation and repository preparation. AI tools also supported visual exploration. Gemini is the runtime language model that selects shopping tools.
+
+Checks included source review, commerce and authorization regressions, MCP protocol tests, isolated browser fixtures, accessibility checks and targeted live host/guest flows. These checks corrected replacement-budget accounting, profile compatibility and duplicated shared-cart logic. The original catalogue and fixtures were preserved. Adapted Cult UI and shadcn/ui sources retain their MIT notices.
+
+AI assistance and passing tests do not guarantee correctness. The participant must understand and explain the submitted code, consent flow, trade-offs and AI contributions during the walkthrough. The repository cannot certify that understanding or hidden-test success.
+
+## Test commands
+
 ```sh
 uv run --locked ruff check app scripts tests
 uv run --locked ruff format --check app scripts tests
@@ -93,7 +140,7 @@ npm --prefix web test
 
 Install Chromium once from `web/` with `npx playwright install chromium`. Windows tests can use installed Edge. `PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH` selects another compatible browser. `PLAYWRIGHT_BASE_URL` targets a running deployment.
 
-The suite contains **102 backend tests** and **14 browser tests**. Backend tests use simulated provider responses and real MCP dispatch. Browser tests use isolated API/SSE fixtures and axe accessibility checks. CI consumes no Gemini quota.
+The suite contains **105 backend tests** and **15 browser tests**. Backend tests use simulated provider responses and real MCP dispatch. Browser tests use isolated API/SSE fixtures and axe accessibility checks. CI consumes no Gemini quota.
 
 Separate live two-session checks verified guest Gemini/MCP additions, host refresh, Done, blocked guest checkout and link revocation. The recorded 40-intent benchmark predates the latest group-chat work. It includes 34 completed cases, six catalogue-unavailable requests and zero observed constraint violations. See [evaluation/README.md](evaluation/README.md) for scope. Organizer hidden tests remain unverified.
 
@@ -105,7 +152,7 @@ uv run --locked python scripts/eval_intents.py --base-url http://127.0.0.1:8000 
 
 ## Deployment
 
-Vercel configuration lives in `vercel.json`. Keep database and model credentials in the host secret store. Initialize PostgreSQL with `uv run --locked python -m app.setup_db` using a session connection and your selected schema. The hosted runtime can use a transaction pooler. Apply explicit migrations for future schema changes. Deploying does not migrate an existing hosted schema automatically.
+Vercel configuration lives in `vercel.json`. Keep database and model credentials in the host secret store. Initialize PostgreSQL with `uv run --locked python -m app.setup_db` using a session connection and your selected schema. The hosted runtime can use a transaction pooler. For an existing database, run `uv run --locked python -m app.migrate` to expand the diet constraint before deploying eggetarian support. The migration preserves existing users and sessions. Apply explicit migrations for future schema changes. Deploying does not migrate an existing hosted schema automatically.
 
 The Dockerfile builds the frontend and Python runtime and runs as a non-root user. Supply PostgreSQL for durable storage or mount a writable volume at `/app/.data` for SQLite. `/health` is the readiness endpoint.
 
@@ -113,6 +160,8 @@ The Dockerfile builds the frontend and Python runtime and runs as a non-root use
 docker build -t twiggy-genie .
 docker run --rm -p 8000:8000 twiggy-genie
 ```
+
+On hosts with runtime-only database secrets, set `TWIGGY_MIGRATE_DIET=1` for the deployment to run the same migration at startup. Once the constraint is current, subsequent starts only inspect it. This flag is a deployment setting and exposes no HTTP migration endpoint.
 
 ## Repository layout
 

@@ -98,7 +98,13 @@ def create_user(client, **profile):
 
 @pytest.mark.parametrize(
     "diet, normalized",
-    [("veg", "veg"), ("vegetarian", "veg"), ("jain", "jain"), ("nonveg", "nonveg")],
+    [
+        ("veg", "veg"),
+        ("vegetarian", "veg"),
+        ("jain", "jain"),
+        ("nonveg", "nonveg"),
+        ("eggetarian", "eggetarian"),
+    ],
 )
 def test_eval_token_contract_creates_fresh_owned_profile(client, diet, normalized):
     payload = {"diet": diet, "allergens": ["peanut"], "city": "bengaluru", "budget": 500}

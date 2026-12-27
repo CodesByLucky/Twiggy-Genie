@@ -9,6 +9,7 @@ from fastapi.staticfiles import StaticFiles
 from sqlalchemy import select
 from sqlalchemy.exc import SQLAlchemyError
 from sqlalchemy.orm import Session
+from starlette.concurrency import run_in_threadpool
 
 from app import accounts, catalogue, checkout, genie, group_cart, tracking
 from app.db import engine
@@ -17,6 +18,10 @@ from app.mcp_server import mcp_lifespan, mcp_route
 
 @asynccontextmanager
 async def lifespan(_app: FastAPI):
+    if os.environ.get("TWIGGY_MIGRATE_DIET") == "1":
+        from app.migrate import upgrade_eggetarian
+
+        await run_in_threadpool(upgrade_eggetarian)
     # Local setup is automatic. Hosted processes use the explicit setup command.
     if not os.environ.get("DATABASE_URL"):
         from app.setup_db import initialize_database

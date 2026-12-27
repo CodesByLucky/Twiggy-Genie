@@ -36,7 +36,7 @@ from sqlalchemy.orm import Mapped, Session, mapped_column
 from app.constants import ALLERGENS, CITIES, CITY_CENTRES
 from app.db import Base, get_db, lock_user
 
-Diet = Literal["veg", "nonveg", "jain"]
+Diet = Literal["veg", "nonveg", "jain", "eggetarian"]
 SESSION_TTL_SECONDS = 24 * 60 * 60
 
 router = APIRouter(tags=["Accounts"])
@@ -49,7 +49,7 @@ dummy_password_hash = password_hasher.hash(token_urlsafe(32))
 class User(Base):
     __tablename__ = "users"
     __table_args__ = (
-        CheckConstraint("diet IN ('veg', 'nonveg', 'jain')", name="ck_users_diet"),
+        CheckConstraint("diet IN ('veg', 'nonveg', 'jain', 'eggetarian')", name="ck_users_diet"),
         CheckConstraint("default_budget > 0", name="ck_users_default_budget"),
         CheckConstraint("profile_revision >= 0", name="ck_users_profile_revision"),
     )
@@ -159,7 +159,7 @@ class ProfileResponse(BaseModel):
 
 class EvalProfile(ProfileUpdate):
     city: str = Field(min_length=1, max_length=50)
-    diet: Literal["veg", "vegetarian", "jain", "nonveg"]
+    diet: Literal["veg", "vegetarian", "jain", "nonveg", "eggetarian"]
     default_budget: int | None = Field(
         default=None,
         strict=True,

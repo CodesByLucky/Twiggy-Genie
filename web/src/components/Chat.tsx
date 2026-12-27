@@ -1,6 +1,7 @@
 import { ArrowDownRight, ArrowRight, ArrowUp, Check, Plus } from 'lucide-react';
 import { useEffect, useRef, useState } from 'react';
 import { motion, useReducedMotion } from 'motion/react';
+import { ToolCalls } from './ToolCalls';
 import { Typing } from './Typing';
 import { MenuRow } from './MenuRow';
 import { rupees, STARTERS } from '../data';
@@ -46,6 +47,7 @@ function GenieReply({ reply }: GenieReplyProps) {
       <div className="genie-message">
         <span className="message-name">Genie</span>
         <p>{message}</p>
+        <ToolCalls trace={reply.trace} />
         {'speechSynthesis' in window && (
           <button
             type="button"
@@ -123,7 +125,8 @@ function DishOptions({
           );
           const dietConflict =
             profile &&
-            ((profile.diet === 'veg' && dish.veg_type !== 'veg') ||
+            ((profile.diet === 'eggetarian' && dish.veg_type === 'nonveg') ||
+              (profile.diet === 'veg' && dish.veg_type !== 'veg') ||
               (profile.diet === 'jain' && (dish.veg_type !== 'veg' || !dish.jain_friendly)));
           const restriction =
             excluded.length > 0

@@ -23,7 +23,7 @@ ORDER_STATUS_AFTER_SECONDS = (5, 10, 25, 45)
 
 Database = Annotated[Session, Depends(get_db)]
 CurrentUser = Annotated[User, Depends(get_current_user)]
-Diet = Literal["veg", "nonveg", "jain"]
+Diet = Literal["veg", "nonveg", "jain", "eggetarian"]
 
 
 class Cart(Base):
