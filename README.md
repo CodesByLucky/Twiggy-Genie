@@ -1,6 +1,6 @@
 # Twiggy Genie
 
-A dining concierge with Gemini tool calling, authenticated MCP tools and shared carts. Built for India AI Open, Round 2.
+A dining concierge with Gemini tool calling, authenticated MCP tools and shared carts. 
 
 [Live application](https://twiggy-genie-two-peach.vercel.app/) · [API documentation](https://twiggy-genie-two-peach.vercel.app/docs) · [Architecture](ARCHITECTURE.md) · [Verification](AUDIT.md)
 
