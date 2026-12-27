@@ -1,0 +1,15 @@
+.data/
+.git/
+.pytest_cache/
+.ruff_cache/
+.venv/
+.env
+.env.*
+**/__pycache__/
+web/node_modules/
+web/dist/
+web/test-results/
+web/playwright-report/
+tests/
+twiggy_genie_v1/*.csv
+twiggy_genie_v1/intents.json

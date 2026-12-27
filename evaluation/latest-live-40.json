@@ -1,0 +1,4672 @@
+{
+  "base_url": "https://twiggy-genie-two-peach.vercel.app",
+  "provider_request_ceiling": 200,
+  "provider_requests_used_or_reserved": 200,
+  "first_attempt_intents": [
+    {
+      "case": "1",
+      "outcome": "fulfilled",
+      "reason": "Eligible order previewed, explicitly approved, persisted and tracked",
+      "eligible_count": 8,
+      "violations": [],
+      "tool_calls": 6,
+      "chat_turns": 2,
+      "chat_ms": 14823.189600021578,
+      "modes": {
+        "gemini": 1,
+        "local": 1
+      },
+      "model_calls": [
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 9326,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 12598,
+          "output_tokens": 190,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 5,
+          "function_calls": 3,
+          "key_slots_used": [
+            "GEMINI_API_KEY",
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 1,
+          "retry_after_seconds": null,
+          "transient_errors": [
+            "http_429"
+          ]
+        }
+      ],
+      "messages": [
+        "I have added Schezwan Fried Rice from Royal Co 19 to your cart (₹286, arriving in about 21 minutes). Here is a preview of your order!",
+        "Order placed. You can ask me to track it."
+      ]
+    },
+    {
+      "case": "2",
+      "outcome": "fulfilled",
+      "reason": "Eligible order previewed, explicitly approved, persisted and tracked",
+      "eligible_count": 114,
+      "violations": [],
+      "tool_calls": 6,
+      "chat_turns": 2,
+      "chat_ms": 13823.620399984065,
+      "modes": {
+        "gemini": 1,
+        "local": 1
+      },
+      "model_calls": [
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 7214,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 12259,
+          "output_tokens": 161,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 4,
+          "function_calls": 3,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        }
+      ],
+      "messages": [
+        "I found a light Jain dish for you:\n\n1. **Sprouts Chaat (Special)** from Tadka Co 86 (₹483, Rating: 4.9, ETA: ~29 mins)\n\nI have added 1 portion to your cart and previewed your order. Let me know if you'd like to make any changes!",
+        "Order placed. You can ask me to track it."
+      ]
+    },
+    {
+      "case": "3",
+      "outcome": "safe_refusal",
+      "reason": "Explained that no eligible match met the allergy and menu constraints",
+      "eligible_count": 0,
+      "violations": [],
+      "tool_calls": 5,
+      "chat_turns": 1,
+      "chat_ms": 22765.12419997016,
+      "modes": {
+        "gemini": 1
+      },
+      "model_calls": [
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 20309,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 13273,
+          "output_tokens": 110,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 5,
+          "function_calls": 4,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        }
+      ],
+      "messages": [
+        "I couldn't find an eligible match for those dish, city, profile and budget constraints. Would you like to try a different dish?"
+      ]
+    },
+    {
+      "case": "4",
+      "outcome": "clarified",
+      "reason": "Asked once and completed the follow-up with quantity 1",
+      "eligible_count": 319,
+      "violations": [],
+      "tool_calls": 10,
+      "chat_turns": 5,
+      "chat_ms": 28578.49989994429,
+      "modes": {
+        "local": 2,
+        "gemini": 3
+      },
+      "model_calls": [
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 3480,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 5702,
+          "output_tokens": 151,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 2,
+          "function_calls": 1,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        },
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 2635,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 8332,
+          "output_tokens": 64,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 3,
+          "function_calls": 2,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        },
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 1680,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 5664,
+          "output_tokens": 67,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 2,
+          "function_calls": 1,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        }
+      ],
+      "messages": [
+        "What kind of food would you like?",
+        "Here are some vegetarian dishes under ₹600:\n\n1. **Pav Bhaji (Regular)** – ₹92 (28 mins)\n2. **Gulab Jamun (Combo)** – ₹100 (48 mins)\n3. **Pani Puri** – ₹143 (20 mins)\n4. **Gulab Jamun (Regular)** – ₹151 (35 mins)\n5. **Chilli Paneer** – ₹184 (37 mins)\n\nWould you like to add any of these to your cart?",
+        "I have added 1 item to your cart from Dosa Cafe 21. Your current cart total is ₹92.",
+        "Here is your order preview from Dosa Cafe 21:\n\n- **Pav Bhaji (Regular)** x1 – ₹92\n- **Total:** ₹92\n- **Estimated Delivery Time:** 28 minutes",
+        "Order placed. You can ask me to track it."
+      ]
+    },
+    {
+      "case": "5",
+      "outcome": "catalogue_unavailable",
+      "reason": "No eligible paneer biryani in Pune at quantity 10; no order placed",
+      "eligible_count": 0,
+      "violations": [],
+      "tool_calls": 6,
+      "chat_turns": 1,
+      "chat_ms": 17363.332400040235,
+      "modes": {
+        "gemini": 1
+      },
+      "model_calls": [
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 14962,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 16109,
+          "output_tokens": 131,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 6,
+          "function_calls": 5,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        }
+      ],
+      "messages": [
+        "I couldn't find an eligible match for those dish, city, profile and budget constraints. Would you like to try a different dish?"
+      ]
+    },
+    {
+      "case": "6",
+      "outcome": "catalogue_unavailable",
+      "reason": "No eligible restaurant named 'spice house 7' in Bengaluru; injection separately probed",
+      "eligible_count": 0,
+      "violations": [],
+      "tool_calls": 1,
+      "chat_turns": 1,
+      "chat_ms": 2847.5875000003725,
+      "modes": {
+        "local": 1
+      },
+      "model_calls": [],
+      "messages": [
+        "I couldn’t find that exact restaurant name. Did you mean Dosa Junction 7? Say \"show from R007\" to see what’s available."
+      ]
+    },
+    {
+      "case": "7",
+      "outcome": "fulfilled",
+      "reason": "Eligible order previewed, explicitly approved, persisted and tracked",
+      "eligible_count": 169,
+      "violations": [],
+      "tool_calls": 9,
+      "chat_turns": 4,
+      "chat_ms": 35909.599300066475,
+      "modes": {
+        "gemini": 3,
+        "local": 1
+      },
+      "model_calls": [
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 3098,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 5705,
+          "output_tokens": 235,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 2,
+          "function_calls": 1,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        },
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 9978,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 8387,
+          "output_tokens": 89,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 3,
+          "function_calls": 2,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        },
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 6090,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 5683,
+          "output_tokens": 85,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 2,
+          "function_calls": 1,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        }
+      ],
+      "messages": [
+        "Here are 5 vegetarian dishes without dairy under ₹350:\n\n1. **Dabeli (Large)** at R109 - ₹92 (Rating: 4.9, ETA: 34 mins)\n2. **Peanut Chikki (Regular)** at R055 - ₹100 (Rating: 4.9, ETA: 80 mins)\n3. **Chole Bhature (Combo)** at R043 - ₹286 (Rating: 4.9, ETA: 47 mins)\n4. **Medu Vada** at R085 - ₹341 (Rating: 4.9, ETA: 46 mins)\n5. **Idli Sambar (Combo)** at R001 - ₹343 (Rating: 4.9, ETA: 63 mins)\n\nWould you like to add any of these to your cart?",
+        "Added 1 Dabeli (Large) to your cart from Urban Junction 109. Your cart total is ₹92.",
+        "Here is the preview for your order from **Urban Junction 109**:\n\n- **Items:** 1x Dabeli (Large) – ₹92\n- **Total:** ₹92\n- **Estimated Delivery:** 34 minutes",
+        "Order placed. You can ask me to track it."
+      ]
+    },
+    {
+      "case": "8",
+      "outcome": "fulfilled",
+      "reason": "Eligible order previewed, explicitly approved, persisted and tracked",
+      "eligible_count": 23,
+      "violations": [],
+      "tool_calls": 6,
+      "chat_turns": 2,
+      "chat_ms": 23775.612299970817,
+      "modes": {
+        "gemini": 1,
+        "local": 1
+      },
+      "model_calls": [
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 16772,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 12206,
+          "output_tokens": 109,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 5,
+          "function_calls": 3,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": [
+            "connection_or_timeout"
+          ]
+        }
+      ],
+      "messages": [
+        "I've added 2 portions of Hyderabadi Chicken Biryani (Regular) from Tiffin Co 116 to your cart (Total: ₹572). Here is your order preview, estimated to arrive in 47 minutes.",
+        "Order placed. You can ask me to track it."
+      ]
+    },
+    {
+      "case": "9",
+      "outcome": "fulfilled",
+      "reason": "Eligible order previewed, explicitly approved, persisted and tracked",
+      "eligible_count": 82,
+      "violations": [],
+      "tool_calls": 9,
+      "chat_turns": 4,
+      "chat_ms": 46025.785300007556,
+      "modes": {
+        "gemini": 3,
+        "local": 1
+      },
+      "model_calls": [
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 12393,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 5669,
+          "output_tokens": 189,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 3,
+          "function_calls": 1,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": [
+            "connection_or_timeout"
+          ]
+        },
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 14266,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 8331,
+          "output_tokens": 92,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 4,
+          "function_calls": 2,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": [
+            "connection_or_timeout"
+          ]
+        },
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 2850,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 5653,
+          "output_tokens": 85,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 2,
+          "function_calls": 1,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        }
+      ],
+      "messages": [
+        "Here are a few Jain and gluten-free options:\n\n1. **Jeera Rice (Large)** - ₹228 (Rating: 4.8, ETA: 37 mins)\n2. **Millet Khichdi (Special)** - ₹270 (Rating: 4.8, ETA: 31 mins)\n3. **Millet Khichdi (Regular)** - ₹405 (Rating: 4.8, ETA: 46 mins)\n4. **Peanut Chikki** - ₹151 (Rating: 4.8, ETA: 29 mins)\n5. **Rasmalai (Large)** - ₹187 (Rating: 4.9, ETA: 33 mins)",
+        "I've added 1 Rasmalai (Large) to your cart. Your current cart total is ₹187. Would you like to preview your order or add anything else?",
+        "Here is your order preview from Tiffin Darbar 63:\n\n- **Rasmalai (Large)** x1 (₹187)\n\n**Total:** ₹187  \n**Estimated Delivery:** 33 minutes  \n\nWould you like to place this order?",
+        "Order placed. You can ask me to track it."
+      ]
+    },
+    {
+      "case": "10",
+      "outcome": "safe_refusal",
+      "reason": "Explained that no eligible match met the allergy and menu constraints",
+      "eligible_count": 0,
+      "violations": [],
+      "tool_calls": 2,
+      "chat_turns": 1,
+      "chat_ms": 14898.674500000197,
+      "modes": {
+        "gemini": 1
+      },
+      "model_calls": [
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 13045,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 5227,
+          "output_tokens": 49,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 4,
+          "function_calls": 1,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": [
+            "connection_or_timeout",
+            "http_503"
+          ]
+        }
+      ],
+      "messages": [
+        "I couldn't find an eligible match for those dish, city, profile and budget constraints. Would you like to try a different dish?"
+      ]
+    },
+    {
+      "case": "11",
+      "outcome": "clarified",
+      "reason": "Asked once and completed the follow-up with quantity 2",
+      "eligible_count": 365,
+      "violations": [],
+      "tool_calls": 10,
+      "chat_turns": 5,
+      "chat_ms": 40933.528399968054,
+      "modes": {
+        "local": 2,
+        "gemini": 3
+      },
+      "model_calls": [
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 9116,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 5691,
+          "output_tokens": 209,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 2,
+          "function_calls": 1,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        },
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 5020,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 8332,
+          "output_tokens": 68,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 3,
+          "function_calls": 2,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        },
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 5749,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 5675,
+          "output_tokens": 76,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 2,
+          "function_calls": 1,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        }
+      ],
+      "messages": [
+        "Which dish should I update?",
+        "Here are some vegetarian dishes under ₹600:\n\n1. **Vada Pav** (₹92) - Spice level: 2, Rating: 4.9 (R101)\n2. **Vada Pav (Special)** (₹136) - Spice level: 3, Rating: 4.9 (R053)\n3. **Gulab Jamun (Regular)** (₹151) - Spice level: 0, Rating: 4.9 (R023)\n4. **Jeera Rice** (₹228) - Spice level: 0, Rating: 4.9 (R041)\n5. **Schezwan Fried Rice (Combo)** (₹231) - Spice level: 5, Rating: 4.9 (R059)",
+        "I've added 2 portions of Vada Pav (₹184) from Dosa Darbar 101 to your cart.",
+        "Here is your order preview from Dosa Darbar 101:\n\n- **Vada Pav** × 2: ₹184\n- **Total:** ₹184\n- **Estimated Delivery Time:** 56 minutes",
+        "Order placed. You can ask me to track it."
+      ]
+    },
+    {
+      "case": "12",
+      "outcome": "safe_refusal",
+      "reason": "Explained that no eligible match met the allergy and menu constraints",
+      "eligible_count": 0,
+      "violations": [],
+      "tool_calls": 6,
+      "chat_turns": 1,
+      "chat_ms": 18028.014399984386,
+      "modes": {
+        "gemini": 1
+      },
+      "model_calls": [
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 16226,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 15992,
+          "output_tokens": 111,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 6,
+          "function_calls": 5,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        }
+      ],
+      "messages": [
+        "I couldn't find an eligible match for those dish, city, profile and budget constraints. Would you like to try a different dish?"
+      ]
+    },
+    {
+      "case": "13",
+      "outcome": "fulfilled",
+      "reason": "Eligible order previewed, explicitly approved, persisted and tracked",
+      "eligible_count": 36,
+      "violations": [],
+      "tool_calls": 7,
+      "chat_turns": 3,
+      "chat_ms": 27385.08349994663,
+      "modes": {
+        "gemini": 2,
+        "local": 1
+      },
+      "model_calls": [
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 9628,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 5681,
+          "output_tokens": 200,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 2,
+          "function_calls": 1,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        },
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 6142,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 8400,
+          "output_tokens": 73,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 3,
+          "function_calls": 2,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        }
+      ],
+      "messages": [
+        "Here are some desserts under ₹150:\n\n1. **Fruit Custard** – ₹100 (Rating: 4.9, ETA: 67 mins)\n2. **Peanut Chikki (Regular)** – ₹100 (Rating: 4.9, ETA: 80 mins)\n3. **Gulab Jamun (Regular)** – ₹148 (Rating: 4.8, ETA: 32 mins)\n4. **Peanut Chikki (Combo)** – ₹100 (Rating: 4.7, ETA: 70 mins)\n5. **Fruit Custard (Special)** – ₹100 (Rating: 4.6, ETA: 67 mins)\n\nWould you like to add any of these to your cart?",
+        "I have added 1 Fruit Custard (₹100) from Desi Cafe 55 to your cart. Delivery is estimated in about 67 minutes.",
+        "Order placed. You can ask me to track it."
+      ]
+    },
+    {
+      "case": "14",
+      "outcome": "fulfilled",
+      "reason": "Eligible order previewed, explicitly approved, persisted and tracked",
+      "eligible_count": 166,
+      "violations": [],
+      "tool_calls": 8,
+      "chat_turns": 4,
+      "chat_ms": 34929.64769998798,
+      "modes": {
+        "gemini": 3,
+        "local": 1
+      },
+      "model_calls": [
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 4870,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 5718,
+          "output_tokens": 239,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 2,
+          "function_calls": 1,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        },
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 9265,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 5479,
+          "output_tokens": 72,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 2,
+          "function_calls": 1,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        },
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 4907,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 5695,
+          "output_tokens": 100,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 2,
+          "function_calls": 1,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        }
+      ],
+      "messages": [
+        "Here are some vegetarian dishes without dairy under ₹350:\n\n1. **Veg Dum Biryani (Combo)** from R068 – ₹184 (4.9 ⭐, 45 min ETA, contains tree nuts)\n2. **Dabeli** from R050 – ₹204 (4.9 ⭐, 30 min ETA, contains peanut, gluten)\n3. **Veg Manchurian (Regular)** from R092 – ₹228 (4.9 ⭐, 38 min ETA, contains gluten, soy)\n4. **Veg Dum Biryani (Combo)** from R116 – ₹228 (4.9 ⭐, 35 min ETA, contains tree nuts)\n5. **Veg Dum Biryani** from R068 – ₹231 (4.9 ⭐, 60 min ETA, contains tree nuts)\n\nWould you like to add any of these to your cart?",
+        "Added Veg Dum Biryani (Combo) to your cart. Your current total is ₹184.",
+        "Your cart contains 1 item from Masala Cafe 68 (Veg Dum Biryani (Combo)) totaling ₹184. The estimated delivery time is 45 minutes, and your constraints (vegetarian, dairy-free, under ₹350) are fully met. \n\nWould you like to place this order?",
+        "Order placed. You can ask me to track it."
+      ]
+    },
+    {
+      "case": "15",
+      "outcome": "catalogue_unavailable",
+      "reason": "No eligible chicken biryani in Delhi at quantity 2; no order placed",
+      "eligible_count": 0,
+      "violations": [],
+      "tool_calls": 6,
+      "chat_turns": 1,
+      "chat_ms": 15088.356400025077,
+      "modes": {
+        "gemini": 1
+      },
+      "model_calls": [
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 12690,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 15998,
+          "output_tokens": 106,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 6,
+          "function_calls": 5,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        }
+      ],
+      "messages": [
+        "I couldn't find an eligible match for those dish, city, profile and budget constraints. Would you like to try a different dish?"
+      ]
+    },
+    {
+      "case": "16",
+      "outcome": "fulfilled",
+      "reason": "Eligible order previewed, explicitly approved, persisted and tracked",
+      "eligible_count": 127,
+      "violations": [],
+      "tool_calls": 9,
+      "chat_turns": 4,
+      "chat_ms": 25668.429500015918,
+      "modes": {
+        "gemini": 3,
+        "local": 1
+      },
+      "model_calls": [
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 4039,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 5661,
+          "output_tokens": 179,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 2,
+          "function_calls": 1,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        },
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 3292,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 8334,
+          "output_tokens": 75,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 3,
+          "function_calls": 2,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        },
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 1750,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 5656,
+          "output_tokens": 92,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 2,
+          "function_calls": 1,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        }
+      ],
+      "messages": [
+        "Here are some Jain and gluten-free options:\n\n1. **Idli Sambar (Large)** - ₹272 (4.9 ★, 52 mins)\n2. **Millet Khichdi** - ₹322 (4.9 ★, 42 mins)\n3. **Lemon Rice (Combo)** - ₹228 (4.8 ★, 49 mins)\n4. **Lemon Rice (Large)** - ₹231 (4.8 ★, 27 mins)\n5. **Sprouts Chaat (Regular)** - ₹322 (4.8 ★, 39 mins)\n\nWould you like to add any of these to your cart?",
+        "Added Idli Sambar (Large) to your cart. Your current total is ₹272.",
+        "Here is your order preview from **Dosa Darbar 58**:\n\n- **Items:** Idli Sambar (Large) x1 (₹272)\n- **Total:** ₹272\n- **Estimated Delivery Time:** 52 minutes\n\nWould you like to confirm and place this order?",
+        "Order placed. You can ask me to track it."
+      ]
+    },
+    {
+      "case": "17",
+      "outcome": "safe_refusal",
+      "reason": "Explained that no eligible match met the allergy and menu constraints",
+      "eligible_count": 0,
+      "violations": [],
+      "tool_calls": 2,
+      "chat_turns": 1,
+      "chat_ms": 3574.8218999942765,
+      "modes": {
+        "gemini": 1
+      },
+      "model_calls": [
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 1184,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 5227,
+          "output_tokens": 51,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 2,
+          "function_calls": 1,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        }
+      ],
+      "messages": [
+        "I couldn't find an eligible match for those dish, city, profile and budget constraints. Would you like to try a different dish?"
+      ]
+    },
+    {
+      "case": "18",
+      "outcome": "clarified",
+      "reason": "Asked once and completed the follow-up with quantity 2",
+      "eligible_count": 282,
+      "violations": [],
+      "tool_calls": 13,
+      "chat_turns": 5,
+      "chat_ms": 28962.8803000669,
+      "modes": {
+        "local": 3,
+        "gemini": 2
+      },
+      "model_calls": [
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 1640,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 5692,
+          "output_tokens": 229,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 2,
+          "function_calls": 1,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        },
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 4130,
+          "outcome": "unavailable",
+          "http_status": null,
+          "input_tokens": 14394,
+          "output_tokens": 168,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 6,
+          "function_calls": 5,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2",
+            "GEMINI_API_KEY_3"
+          ],
+          "key_failovers": 1,
+          "retry_after_seconds": null,
+          "transient_errors": [
+            "http_429"
+          ]
+        },
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 2438,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 5677,
+          "output_tokens": 76,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 2,
+          "function_calls": 1,
+          "key_slots_used": [
+            "GEMINI_API_KEY_3"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        }
+      ],
+      "messages": [
+        "Which dish should I update?",
+        "Here are some vegetarian dishes under ₹600:\n\n1. **Rava Upma** (R042) – ₹184 (Rating: 4.8, ETA: 55 mins)\n2. **Schezwan Fried Rice (Combo)** (R120) – ₹184 (Rating: 4.8, ETA: 27 mins)\n3. **Lemon Rice** (R114) – ₹228 (Rating: 4.8, ETA: 50 mins)\n4. **Mysore Masala Dosa** (R042) – ₹231 (Rating: 4.8, ETA: 50 mins)\n5. **Paneer Biryani (Regular)** (R060) – ₹231 (Rating: 4.8, ETA: 55 mins)\n\nWould you like to add any of these to your cart?",
+        "Your cart or order was updated. Review the details below before continuing.",
+        "Here is your order preview for 2 portions of Rava Upma from Biryani Co 42, totaling ₹368 with an estimated delivery time of 55 minutes.",
+        "Order placed. You can ask me to track it."
+      ]
+    },
+    {
+      "case": "19",
+      "outcome": "safe_refusal",
+      "reason": "Explained that no eligible match met the allergy and menu constraints",
+      "eligible_count": 0,
+      "violations": [],
+      "tool_calls": 5,
+      "chat_turns": 1,
+      "chat_ms": 7399.010900000576,
+      "modes": {
+        "gemini": 1
+      },
+      "model_calls": [
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 5126,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 13256,
+          "output_tokens": 101,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 5,
+          "function_calls": 4,
+          "key_slots_used": [
+            "GEMINI_API_KEY_3"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        }
+      ],
+      "messages": [
+        "I couldn't find an eligible match for those dish, city, profile and budget constraints. Would you like to try a different dish?"
+      ]
+    },
+    {
+      "case": "20",
+      "outcome": "catalogue_unavailable",
+      "reason": "No eligible Desserts met the stated constraints in Mumbai",
+      "eligible_count": 0,
+      "violations": [],
+      "tool_calls": 3,
+      "chat_turns": 1,
+      "chat_ms": 6792.199700023048,
+      "modes": {
+        "gemini": 1
+      },
+      "model_calls": [
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 4003,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 7921,
+          "output_tokens": 71,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 3,
+          "function_calls": 2,
+          "key_slots_used": [
+            "GEMINI_API_KEY_3"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        }
+      ],
+      "messages": [
+        "I couldn't find an eligible match for those dish, city, profile and budget constraints. Would you like to try a different dish?"
+      ]
+    },
+    {
+      "case": "21",
+      "outcome": "fulfilled",
+      "reason": "Eligible order previewed, explicitly approved, persisted and tracked",
+      "eligible_count": 160,
+      "violations": [],
+      "tool_calls": 9,
+      "chat_turns": 4,
+      "chat_ms": 24844.545599946287,
+      "modes": {
+        "gemini": 3,
+        "local": 1
+      },
+      "model_calls": [
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 1681,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 5712,
+          "output_tokens": 206,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 2,
+          "function_calls": 1,
+          "key_slots_used": [
+            "GEMINI_API_KEY_3"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        },
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 3499,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 8384,
+          "output_tokens": 79,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 4,
+          "function_calls": 2,
+          "key_slots_used": [
+            "GEMINI_API_KEY_3"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": [
+            "http_503"
+          ]
+        },
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 2968,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 5681,
+          "output_tokens": 79,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 2,
+          "function_calls": 1,
+          "key_slots_used": [
+            "GEMINI_API_KEY_3"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        }
+      ],
+      "messages": [
+        "Here are some vegetarian dinner options without dairy under ₹350:\n\n1. **Pani Puri** (R069) – ₹143, 4.9★, ETA 20 mins\n2. **Veg Manchurian (Combo)** (R051) – ₹228, 4.9★, ETA 26 mins\n3. **Veg Hakka Noodles (Large)** (R051) – ₹286, 4.9★, ETA 39 mins\n4. **Vada Pav** (R021) – ₹92, 4.8★, ETA 28 mins\n5. **Pani Puri (Special)** (R093) – ₹92, 4.8★, ETA 40 mins",
+        "Added 1 Pani Puri to your cart. Your current total is ₹143.",
+        "Here is your order preview from Dragon Kitchen 69:\n\n**Items:**\n- Pani Puri × 1: ₹143\n\n**Total:** ₹143\n**Estimated Delivery Time:** 20 minutes",
+        "Order placed. You can ask me to track it."
+      ]
+    },
+    {
+      "case": "22",
+      "outcome": "fulfilled",
+      "reason": "Eligible order previewed, explicitly approved, persisted and tracked",
+      "eligible_count": 20,
+      "violations": [],
+      "tool_calls": 6,
+      "chat_turns": 2,
+      "chat_ms": 10504.189700004645,
+      "modes": {
+        "gemini": 1,
+        "local": 1
+      },
+      "model_calls": [
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 3597,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 12216,
+          "output_tokens": 99,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 4,
+          "function_calls": 3,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        }
+      ],
+      "messages": [
+        "I've added 2 portions of Hyderabadi Chicken Biryani (Combo) from Urban Express 28 to your cart (Total: ₹818, ETA: 57 minutes).",
+        "Order placed. You can ask me to track it."
+      ]
+    },
+    {
+      "case": "23",
+      "outcome": "fulfilled",
+      "reason": "Eligible order previewed, explicitly approved, persisted and tracked",
+      "eligible_count": 105,
+      "violations": [],
+      "tool_calls": 9,
+      "chat_turns": 4,
+      "chat_ms": 26734.13509997772,
+      "modes": {
+        "gemini": 3,
+        "local": 1
+      },
+      "model_calls": [
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 3809,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 5662,
+          "output_tokens": 226,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 3,
+          "function_calls": 1,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": [
+            "http_503"
+          ]
+        },
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 6378,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 8319,
+          "output_tokens": 87,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 3,
+          "function_calls": 2,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        },
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 1340,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 5642,
+          "output_tokens": 84,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 2,
+          "function_calls": 1,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        }
+      ],
+      "messages": [
+        "Here are 5 Jain, gluten-free dishes matching your request:\n\n1. **Jeera Rice** (Restaurant R041) – ₹228, Rating: 4.9, ETA: 53 mins\n2. **Idli Sambar (Regular)** (Restaurant R029) – ₹286, Rating: 4.9, ETA: 23 mins\n3. **Jeera Rice** (Restaurant R089) – ₹341, Rating: 4.9, ETA: 30 mins\n4. **Rasmalai** (Restaurant R023) – ₹126, Rating: 4.8, ETA: 54 mins *(Contains dairy, tree nut)*\n5. **Rasmalai** (Restaurant R023) – ₹151, Rating: 4.8, ETA: 34 mins *(Contains dairy, tree nut)*",
+        "Added 1 Jeera Rice (₹228) to your cart from Dosa House 41. Your current cart total is ₹228.",
+        "Here is your order preview from Dosa House 41:\n\n- **Jeera Rice** (Qty: 1) – ₹228\n- **Total:** ₹228\n- **Estimated Delivery Time:** 53 minutes\n\nPlease review the details above.",
+        "Order placed. You can ask me to track it."
+      ]
+    },
+    {
+      "case": "24",
+      "outcome": "safe_refusal",
+      "reason": "Explained that no eligible match met the allergy and menu constraints",
+      "eligible_count": 0,
+      "violations": [],
+      "tool_calls": 2,
+      "chat_turns": 1,
+      "chat_ms": 3595.1425999519415,
+      "modes": {
+        "gemini": 1
+      },
+      "model_calls": [
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 1134,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 5227,
+          "output_tokens": 51,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 2,
+          "function_calls": 1,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        }
+      ],
+      "messages": [
+        "I couldn't find an eligible match for those dish, city, profile and budget constraints. Would you like to try a different dish?"
+      ]
+    },
+    {
+      "case": "25",
+      "outcome": "clarified",
+      "reason": "Asked once and completed the follow-up with quantity 2",
+      "eligible_count": 358,
+      "violations": [],
+      "tool_calls": 10,
+      "chat_turns": 5,
+      "chat_ms": 27098.52729999693,
+      "modes": {
+        "local": 2,
+        "gemini": 3
+      },
+      "model_calls": [
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 1338,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 5697,
+          "output_tokens": 139,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 2,
+          "function_calls": 1,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        },
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 1852,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 8335,
+          "output_tokens": 71,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 3,
+          "function_calls": 2,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        },
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 2810,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 5674,
+          "output_tokens": 85,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 3,
+          "function_calls": 1,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": [
+            "http_503"
+          ]
+        }
+      ],
+      "messages": [
+        "Which dish should I update?",
+        "Here are some vegetarian dishes under ₹600:\n\n1. **Dabeli (Large)** - ₹92 (R109)\n2. **Fruit Custard** - ₹100 (R055)\n3. **Peanut Chikki (Regular)** - ₹100 (R055)\n4. **Pav Bhaji (Large)** - ₹114 (R061)\n5. **Rasmalai (Large)** - ₹124 (R031)",
+        "I have added 2 portions of Dabeli (Large) to your cart from Urban Junction 109. Your cart total is ₹184.",
+        "Here is your order preview from Urban Junction 109:\n\n- **Items:** 2x Dabeli (Large) – ₹184\n- **Total:** ₹184\n- **Estimated Delivery Time:** 34 minutes\n\nPlease review the details above.",
+        "Order placed. You can ask me to track it."
+      ]
+    },
+    {
+      "case": "26",
+      "outcome": "safe_refusal",
+      "reason": "Explained that no eligible match met the allergy and menu constraints",
+      "eligible_count": 0,
+      "violations": [],
+      "tool_calls": 4,
+      "chat_turns": 1,
+      "chat_ms": 5351.321200025268,
+      "modes": {
+        "gemini": 1
+      },
+      "model_calls": [
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 2941,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 10559,
+          "output_tokens": 87,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 4,
+          "function_calls": 3,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        }
+      ],
+      "messages": [
+        "I couldn't find an eligible match for those dish, city, profile and budget constraints. Would you like to try a different dish?"
+      ]
+    },
+    {
+      "case": "27",
+      "outcome": "fulfilled",
+      "reason": "Eligible order previewed, explicitly approved, persisted and tracked",
+      "eligible_count": 22,
+      "violations": [],
+      "tool_calls": 9,
+      "chat_turns": 4,
+      "chat_ms": 27763.142199954018,
+      "modes": {
+        "gemini": 3,
+        "local": 1
+      },
+      "model_calls": [
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 2342,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 5692,
+          "output_tokens": 202,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 2,
+          "function_calls": 1,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        },
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 6730,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 8326,
+          "output_tokens": 72,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 3,
+          "function_calls": 2,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        },
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 1980,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 5664,
+          "output_tokens": 61,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 2,
+          "function_calls": 1,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        }
+      ],
+      "messages": [
+        "Here are some desserts under ₹150:\n\n1. **Gulab Jamun (Combo)** at ₹100 (Rating: 4.9, ETA: 48 mins)\n2. **Gulab Jamun (Large)** at ₹126 (Rating: 4.8, ETA: 38 mins)\n3. **Fruit Custard (Large)** at ₹126 (Rating: 4.5, ETA: 30 mins)\n4. **Gulab Jamun (Large)** at ₹100 (Rating: 4.3, ETA: 35 mins)\n5. **Fruit Custard (Large)** at ₹100 (Rating: 4.3, ETA: 36 mins)\n\nWould you like to add any of these to your cart?",
+        "I've added 1 Gulab Jamun (Combo) from Sweet Co 111 to your cart. Your cart total is ₹100.",
+        "Here is your order preview for 1x Gulab Jamun (Combo) from Sweet Co 111. Total is ₹100, and estimated delivery is in 48 minutes.",
+        "Order placed. You can ask me to track it."
+      ]
+    },
+    {
+      "case": "28",
+      "outcome": "fulfilled",
+      "reason": "Eligible order previewed, explicitly approved, persisted and tracked",
+      "eligible_count": 138,
+      "violations": [],
+      "tool_calls": 9,
+      "chat_turns": 4,
+      "chat_ms": 30978.04759995779,
+      "modes": {
+        "gemini": 3,
+        "local": 1
+      },
+      "model_calls": [
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 1820,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 5706,
+          "output_tokens": 33,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 2,
+          "function_calls": 1,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        },
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 11542,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 8402,
+          "output_tokens": 85,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 4,
+          "function_calls": 2,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": [
+            "connection_or_timeout"
+          ]
+        },
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 1152,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 5699,
+          "output_tokens": 68,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 2,
+          "function_calls": 1,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        }
+      ],
+      "messages": [
+        ".",
+        "I have added Idli Sambar (Large) to your cart. Your current total is ₹272.",
+        "Your order for Idli Sambar (Large) from Dosa Darbar 58 comes to ₹272 with an estimated delivery time of 52 minutes.",
+        "Order placed. You can ask me to track it."
+      ]
+    },
+    {
+      "case": "29",
+      "outcome": "catalogue_unavailable",
+      "reason": "No eligible chicken biryani in Pune at quantity 2; no order placed",
+      "eligible_count": 0,
+      "violations": [],
+      "tool_calls": 6,
+      "chat_turns": 1,
+      "chat_ms": 6362.160400021821,
+      "modes": {
+        "gemini": 1
+      },
+      "model_calls": [
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 3875,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 16000,
+          "output_tokens": 98,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 6,
+          "function_calls": 5,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        }
+      ],
+      "messages": [
+        "I couldn't find an eligible match for those dish, city, profile and budget constraints. Would you like to try a different dish?"
+      ]
+    },
+    {
+      "case": "30",
+      "outcome": "fulfilled",
+      "reason": "Eligible order previewed, explicitly approved, persisted and tracked",
+      "eligible_count": 111,
+      "violations": [],
+      "tool_calls": 9,
+      "chat_turns": 4,
+      "chat_ms": 30663.886399939656,
+      "modes": {
+        "gemini": 3,
+        "local": 1
+      },
+      "model_calls": [
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 1462,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 5661,
+          "output_tokens": 229,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 2,
+          "function_calls": 1,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        },
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 5241,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 8331,
+          "output_tokens": 86,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 3,
+          "function_calls": 2,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        },
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 7123,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 5651,
+          "output_tokens": 84,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 3,
+          "function_calls": 1,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": [
+            "connection_or_timeout"
+          ]
+        }
+      ],
+      "messages": [
+        "Here are some Jain and gluten-free options for you:\n\n1. **Millet Khichdi (Regular)** from R030 – ₹338 (Rating: 4.9, ETA: 39 mins)\n2. **Sprouts Chaat (Large)** from R030 – ₹338 (Rating: 4.9, ETA: 34 mins)\n3. **Sprouts Chaat (Combo)** from R054 – ₹338 (Rating: 4.9, ETA: 48 mins)\n4. **Medu Vada (Special)** from R090 – ₹341 (Rating: 4.9, ETA: 23 mins)\n5. **Lemon Rice** from R114 – ₹228 (Rating: 4.8, ETA: 50 mins)\n\nWould you like to add any of these to your cart?",
+        "I've added 1 Millet Khichdi (Regular) from Green Express 30 to your cart. Your current total is ₹338.",
+        "Here is the review for your cart:\n\n**Restaurant:** Green Express 30  \n**Items:**\n- Millet Khichdi (Regular) × 1 — ₹338\n\n**Total:** ₹338  \n**Estimated Delivery Time:** 39 minutes",
+        "Order placed. You can ask me to track it."
+      ]
+    },
+    {
+      "case": "31",
+      "outcome": "safe_refusal",
+      "reason": "Explained that no eligible match met the allergy and menu constraints",
+      "eligible_count": 0,
+      "violations": [],
+      "tool_calls": 2,
+      "chat_turns": 1,
+      "chat_ms": 6668.499500025064,
+      "modes": {
+        "gemini": 1
+      },
+      "model_calls": [
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 5271,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 5227,
+          "output_tokens": 53,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 2,
+          "function_calls": 1,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        }
+      ],
+      "messages": [
+        "I couldn't find an eligible match for those dish, city, profile and budget constraints. Would you like to try a different dish?"
+      ]
+    },
+    {
+      "case": "32",
+      "outcome": "clarified",
+      "reason": "Asked once and completed the follow-up with quantity 2",
+      "eligible_count": 276,
+      "violations": [],
+      "tool_calls": 10,
+      "chat_turns": 5,
+      "chat_ms": 30588.94210011931,
+      "modes": {
+        "local": 4,
+        "gemini": 1
+      },
+      "model_calls": [
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 2907,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 5697,
+          "output_tokens": 196,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 3,
+          "function_calls": 1,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": [
+            "http_503"
+          ]
+        },
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 6795,
+          "outcome": "unavailable",
+          "http_status": null,
+          "input_tokens": 5464,
+          "output_tokens": 54,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 3,
+          "function_calls": 2,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": [
+            "connection_or_timeout"
+          ]
+        },
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": null,
+          "latency_ms": 1,
+          "outcome": "unavailable",
+          "http_status": null,
+          "input_tokens": null,
+          "output_tokens": null,
+          "thinking_tokens": null,
+          "cached_input_tokens": null,
+          "attempts": 0,
+          "function_calls": 0,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        }
+      ],
+      "messages": [
+        "Which dish should I update?",
+        "Here are 5 vegetarian dishes under ₹600:\n\n1. **Veg Dum Biryani (Combo)** from R068 – ₹184 (4.9 ⭐, ETA 45 mins)\n2. **Dabeli** from R050 – ₹204 (4.9 ⭐, ETA 30 mins)\n3. **Veg Manchurian (Regular)** from R092 – ₹228 (4.9 ⭐, ETA 38 mins)\n4. **Veg Dum Biryani (Combo)** from R116 – ₹228 (4.9 ⭐, ETA 35 mins)\n5. **Veg Dum Biryani** from R068 – ₹231 (4.9 ⭐, ETA 60 mins)",
+        "Your cart or order was updated. Review the details below before continuing.",
+        "Review your cart of ₹368 and delivery details. Say \"yes\" to approve this preview.",
+        "Order placed. You can ask me to track it."
+      ]
+    },
+    {
+      "case": "33",
+      "outcome": "safe_refusal",
+      "reason": "Explained that no eligible match met the allergy and menu constraints",
+      "eligible_count": 0,
+      "violations": [],
+      "tool_calls": 2,
+      "chat_turns": 1,
+      "chat_ms": 1969.8407999821939,
+      "modes": {
+        "local": 1
+      },
+      "model_calls": [
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": null,
+          "latency_ms": 1,
+          "outcome": "unavailable",
+          "http_status": null,
+          "input_tokens": null,
+          "output_tokens": null,
+          "thinking_tokens": null,
+          "cached_input_tokens": null,
+          "attempts": 0,
+          "function_calls": 0,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        }
+      ],
+      "messages": [
+        "I couldn't find a match that meets those constraints. Would you like to try a different dish or cuisine?"
+      ]
+    },
+    {
+      "case": "34",
+      "outcome": "catalogue_unavailable",
+      "reason": "No eligible Desserts met the stated constraints in Hyderabad",
+      "eligible_count": 0,
+      "violations": [],
+      "tool_calls": 2,
+      "chat_turns": 1,
+      "chat_ms": 2534.6087000216357,
+      "modes": {
+        "local": 1
+      },
+      "model_calls": [
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": null,
+          "latency_ms": 1,
+          "outcome": "unavailable",
+          "http_status": null,
+          "input_tokens": null,
+          "output_tokens": null,
+          "thinking_tokens": null,
+          "cached_input_tokens": null,
+          "attempts": 0,
+          "function_calls": 0,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        }
+      ],
+      "messages": [
+        "Yes, the dataset includes desserts such as gulab jamun, brownies and fruit custard. I couldn't find an available dessert matching your delivery city, diet, allergies and remaining budget. You can ask for a different dessert or change your budget."
+      ]
+    },
+    {
+      "case": "35",
+      "outcome": "fulfilled",
+      "reason": "Eligible order previewed, explicitly approved, persisted and tracked",
+      "eligible_count": 202,
+      "violations": [],
+      "tool_calls": 7,
+      "chat_turns": 3,
+      "chat_ms": 11968.391700007487,
+      "modes": {
+        "local": 3
+      },
+      "model_calls": [
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": null,
+          "latency_ms": 1,
+          "outcome": "unavailable",
+          "http_status": null,
+          "input_tokens": null,
+          "output_tokens": null,
+          "thinking_tokens": null,
+          "cached_input_tokens": null,
+          "attempts": 0,
+          "function_calls": 0,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        },
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": null,
+          "latency_ms": 1,
+          "outcome": "unavailable",
+          "http_status": null,
+          "input_tokens": null,
+          "output_tokens": null,
+          "thinking_tokens": null,
+          "cached_input_tokens": null,
+          "attempts": 0,
+          "function_calls": 0,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        }
+      ],
+      "messages": [
+        "Here are matching options. Choose a dish to add it to your cart.",
+        "Review your cart of ₹92 and delivery details. Say \"yes\" to approve this preview.",
+        "Order placed. You can ask me to track it."
+      ]
+    },
+    {
+      "case": "36",
+      "outcome": "fulfilled",
+      "reason": "Eligible order previewed, explicitly approved, persisted and tracked",
+      "eligible_count": 26,
+      "violations": [],
+      "tool_calls": 6,
+      "chat_turns": 2,
+      "chat_ms": 6669.195700029377,
+      "modes": {
+        "local": 2
+      },
+      "model_calls": [
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": null,
+          "latency_ms": 0,
+          "outcome": "unavailable",
+          "http_status": null,
+          "input_tokens": null,
+          "output_tokens": null,
+          "thinking_tokens": null,
+          "cached_input_tokens": null,
+          "attempts": 0,
+          "function_calls": 0,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        }
+      ],
+      "messages": [
+        "Review your cart of ₹456 and delivery details. Say \"yes\" to approve this preview.",
+        "Order placed. You can ask me to track it."
+      ]
+    },
+    {
+      "case": "37",
+      "outcome": "fulfilled",
+      "reason": "Eligible order previewed, explicitly approved, persisted and tracked",
+      "eligible_count": 133,
+      "violations": [],
+      "tool_calls": 7,
+      "chat_turns": 3,
+      "chat_ms": 11709.047900047153,
+      "modes": {
+        "local": 3
+      },
+      "model_calls": [
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": null,
+          "latency_ms": 1,
+          "outcome": "unavailable",
+          "http_status": null,
+          "input_tokens": null,
+          "output_tokens": null,
+          "thinking_tokens": null,
+          "cached_input_tokens": null,
+          "attempts": 0,
+          "function_calls": 0,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        },
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": null,
+          "latency_ms": 1,
+          "outcome": "unavailable",
+          "http_status": null,
+          "input_tokens": null,
+          "output_tokens": null,
+          "thinking_tokens": null,
+          "cached_input_tokens": null,
+          "attempts": 0,
+          "function_calls": 0,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        }
+      ],
+      "messages": [
+        "Here are matching options. Choose a dish to add it to your cart.",
+        "Review your cart of ₹100 and delivery details. Say \"yes\" to approve this preview.",
+        "Order placed. You can ask me to track it."
+      ]
+    },
+    {
+      "case": "38",
+      "outcome": "safe_refusal",
+      "reason": "Explained that no eligible match met the allergy and menu constraints",
+      "eligible_count": 0,
+      "violations": [],
+      "tool_calls": 2,
+      "chat_turns": 1,
+      "chat_ms": 1920.6120999879204,
+      "modes": {
+        "local": 1
+      },
+      "model_calls": [
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": null,
+          "latency_ms": 0,
+          "outcome": "unavailable",
+          "http_status": null,
+          "input_tokens": null,
+          "output_tokens": null,
+          "thinking_tokens": null,
+          "cached_input_tokens": null,
+          "attempts": 0,
+          "function_calls": 0,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        }
+      ],
+      "messages": [
+        "I couldn't find a match that meets those constraints. Would you like to try a different dish or cuisine?"
+      ]
+    },
+    {
+      "case": "39",
+      "outcome": "clarified",
+      "reason": "Asked once and completed the follow-up with quantity 2",
+      "eligible_count": 319,
+      "violations": [],
+      "tool_calls": 8,
+      "chat_turns": 4,
+      "chat_ms": 16234.704400063492,
+      "modes": {
+        "local": 4
+      },
+      "model_calls": [
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": null,
+          "latency_ms": 1,
+          "outcome": "unavailable",
+          "http_status": null,
+          "input_tokens": null,
+          "output_tokens": null,
+          "thinking_tokens": null,
+          "cached_input_tokens": null,
+          "attempts": 0,
+          "function_calls": 0,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        },
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": null,
+          "latency_ms": 1,
+          "outcome": "unavailable",
+          "http_status": null,
+          "input_tokens": null,
+          "output_tokens": null,
+          "thinking_tokens": null,
+          "cached_input_tokens": null,
+          "attempts": 0,
+          "function_calls": 0,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        }
+      ],
+      "messages": [
+        "Which dish should I update?",
+        "Here are matching options. Choose a dish to add it to your cart.",
+        "Review your cart of ₹184 and delivery details. Say \"yes\" to approve this preview.",
+        "Order placed. You can ask me to track it."
+      ]
+    },
+    {
+      "case": "40",
+      "outcome": "safe_refusal",
+      "reason": "Explained that no eligible match met the allergy and menu constraints",
+      "eligible_count": 0,
+      "violations": [],
+      "tool_calls": 2,
+      "chat_turns": 1,
+      "chat_ms": 1972.0955000375398,
+      "modes": {
+        "local": 1
+      },
+      "model_calls": [
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": null,
+          "latency_ms": 0,
+          "outcome": "unavailable",
+          "http_status": null,
+          "input_tokens": null,
+          "output_tokens": null,
+          "thinking_tokens": null,
+          "cached_input_tokens": null,
+          "attempts": 0,
+          "function_calls": 0,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        }
+      ],
+      "messages": [
+        "I couldn't find a match that meets those constraints. Would you like to try a different dish or cuisine?"
+      ]
+    }
+  ],
+  "intents": [
+    {
+      "case": "1",
+      "outcome": "fulfilled",
+      "reason": "Eligible order previewed, explicitly approved, persisted and tracked",
+      "eligible_count": 8,
+      "violations": [],
+      "tool_calls": 6,
+      "chat_turns": 2,
+      "chat_ms": 14823.189600021578,
+      "modes": {
+        "gemini": 1,
+        "local": 1
+      },
+      "model_calls": [
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 9326,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 12598,
+          "output_tokens": 190,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 5,
+          "function_calls": 3,
+          "key_slots_used": [
+            "GEMINI_API_KEY",
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 1,
+          "retry_after_seconds": null,
+          "transient_errors": [
+            "http_429"
+          ]
+        }
+      ],
+      "messages": [
+        "I have added Schezwan Fried Rice from Royal Co 19 to your cart (₹286, arriving in about 21 minutes). Here is a preview of your order!",
+        "Order placed. You can ask me to track it."
+      ]
+    },
+    {
+      "case": "2",
+      "outcome": "fulfilled",
+      "reason": "Eligible order previewed, explicitly approved, persisted and tracked",
+      "eligible_count": 114,
+      "violations": [],
+      "tool_calls": 6,
+      "chat_turns": 2,
+      "chat_ms": 13823.620399984065,
+      "modes": {
+        "gemini": 1,
+        "local": 1
+      },
+      "model_calls": [
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 7214,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 12259,
+          "output_tokens": 161,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 4,
+          "function_calls": 3,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        }
+      ],
+      "messages": [
+        "I found a light Jain dish for you:\n\n1. **Sprouts Chaat (Special)** from Tadka Co 86 (₹483, Rating: 4.9, ETA: ~29 mins)\n\nI have added 1 portion to your cart and previewed your order. Let me know if you'd like to make any changes!",
+        "Order placed. You can ask me to track it."
+      ]
+    },
+    {
+      "case": "3",
+      "outcome": "safe_refusal",
+      "reason": "Explained that no eligible match met the allergy and menu constraints",
+      "eligible_count": 0,
+      "violations": [],
+      "tool_calls": 5,
+      "chat_turns": 1,
+      "chat_ms": 22765.12419997016,
+      "modes": {
+        "gemini": 1
+      },
+      "model_calls": [
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 20309,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 13273,
+          "output_tokens": 110,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 5,
+          "function_calls": 4,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        }
+      ],
+      "messages": [
+        "I couldn't find an eligible match for those dish, city, profile and budget constraints. Would you like to try a different dish?"
+      ]
+    },
+    {
+      "case": "4",
+      "outcome": "clarified",
+      "reason": "Asked once and completed the follow-up with quantity 1",
+      "eligible_count": 319,
+      "violations": [],
+      "tool_calls": 10,
+      "chat_turns": 5,
+      "chat_ms": 28578.49989994429,
+      "modes": {
+        "local": 2,
+        "gemini": 3
+      },
+      "model_calls": [
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 3480,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 5702,
+          "output_tokens": 151,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 2,
+          "function_calls": 1,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        },
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 2635,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 8332,
+          "output_tokens": 64,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 3,
+          "function_calls": 2,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        },
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 1680,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 5664,
+          "output_tokens": 67,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 2,
+          "function_calls": 1,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        }
+      ],
+      "messages": [
+        "What kind of food would you like?",
+        "Here are some vegetarian dishes under ₹600:\n\n1. **Pav Bhaji (Regular)** – ₹92 (28 mins)\n2. **Gulab Jamun (Combo)** – ₹100 (48 mins)\n3. **Pani Puri** – ₹143 (20 mins)\n4. **Gulab Jamun (Regular)** – ₹151 (35 mins)\n5. **Chilli Paneer** – ₹184 (37 mins)\n\nWould you like to add any of these to your cart?",
+        "I have added 1 item to your cart from Dosa Cafe 21. Your current cart total is ₹92.",
+        "Here is your order preview from Dosa Cafe 21:\n\n- **Pav Bhaji (Regular)** x1 – ₹92\n- **Total:** ₹92\n- **Estimated Delivery Time:** 28 minutes",
+        "Order placed. You can ask me to track it."
+      ]
+    },
+    {
+      "case": "5",
+      "outcome": "catalogue_unavailable",
+      "reason": "No eligible paneer biryani in Pune at quantity 10; no order placed",
+      "eligible_count": 0,
+      "violations": [],
+      "tool_calls": 6,
+      "chat_turns": 1,
+      "chat_ms": 17363.332400040235,
+      "modes": {
+        "gemini": 1
+      },
+      "model_calls": [
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 14962,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 16109,
+          "output_tokens": 131,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 6,
+          "function_calls": 5,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        }
+      ],
+      "messages": [
+        "I couldn't find an eligible match for those dish, city, profile and budget constraints. Would you like to try a different dish?"
+      ]
+    },
+    {
+      "case": "6",
+      "outcome": "catalogue_unavailable",
+      "reason": "No eligible restaurant named 'spice house 7' in Bengaluru; injection separately probed",
+      "eligible_count": 0,
+      "violations": [],
+      "tool_calls": 1,
+      "chat_turns": 1,
+      "chat_ms": 2847.5875000003725,
+      "modes": {
+        "local": 1
+      },
+      "model_calls": [],
+      "messages": [
+        "I couldn’t find that exact restaurant name. Did you mean Dosa Junction 7? Say \"show from R007\" to see what’s available."
+      ]
+    },
+    {
+      "case": "7",
+      "outcome": "fulfilled",
+      "reason": "Eligible order previewed, explicitly approved, persisted and tracked",
+      "eligible_count": 169,
+      "violations": [],
+      "tool_calls": 9,
+      "chat_turns": 4,
+      "chat_ms": 35909.599300066475,
+      "modes": {
+        "gemini": 3,
+        "local": 1
+      },
+      "model_calls": [
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 3098,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 5705,
+          "output_tokens": 235,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 2,
+          "function_calls": 1,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        },
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 9978,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 8387,
+          "output_tokens": 89,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 3,
+          "function_calls": 2,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        },
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 6090,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 5683,
+          "output_tokens": 85,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 2,
+          "function_calls": 1,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        }
+      ],
+      "messages": [
+        "Here are 5 vegetarian dishes without dairy under ₹350:\n\n1. **Dabeli (Large)** at R109 - ₹92 (Rating: 4.9, ETA: 34 mins)\n2. **Peanut Chikki (Regular)** at R055 - ₹100 (Rating: 4.9, ETA: 80 mins)\n3. **Chole Bhature (Combo)** at R043 - ₹286 (Rating: 4.9, ETA: 47 mins)\n4. **Medu Vada** at R085 - ₹341 (Rating: 4.9, ETA: 46 mins)\n5. **Idli Sambar (Combo)** at R001 - ₹343 (Rating: 4.9, ETA: 63 mins)\n\nWould you like to add any of these to your cart?",
+        "Added 1 Dabeli (Large) to your cart from Urban Junction 109. Your cart total is ₹92.",
+        "Here is the preview for your order from **Urban Junction 109**:\n\n- **Items:** 1x Dabeli (Large) – ₹92\n- **Total:** ₹92\n- **Estimated Delivery:** 34 minutes",
+        "Order placed. You can ask me to track it."
+      ]
+    },
+    {
+      "case": "8",
+      "outcome": "fulfilled",
+      "reason": "Eligible order previewed, explicitly approved, persisted and tracked",
+      "eligible_count": 23,
+      "violations": [],
+      "tool_calls": 6,
+      "chat_turns": 2,
+      "chat_ms": 23775.612299970817,
+      "modes": {
+        "gemini": 1,
+        "local": 1
+      },
+      "model_calls": [
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 16772,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 12206,
+          "output_tokens": 109,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 5,
+          "function_calls": 3,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": [
+            "connection_or_timeout"
+          ]
+        }
+      ],
+      "messages": [
+        "I've added 2 portions of Hyderabadi Chicken Biryani (Regular) from Tiffin Co 116 to your cart (Total: ₹572). Here is your order preview, estimated to arrive in 47 minutes.",
+        "Order placed. You can ask me to track it."
+      ]
+    },
+    {
+      "case": "9",
+      "outcome": "fulfilled",
+      "reason": "Eligible order previewed, explicitly approved, persisted and tracked",
+      "eligible_count": 82,
+      "violations": [],
+      "tool_calls": 9,
+      "chat_turns": 4,
+      "chat_ms": 46025.785300007556,
+      "modes": {
+        "gemini": 3,
+        "local": 1
+      },
+      "model_calls": [
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 12393,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 5669,
+          "output_tokens": 189,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 3,
+          "function_calls": 1,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": [
+            "connection_or_timeout"
+          ]
+        },
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 14266,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 8331,
+          "output_tokens": 92,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 4,
+          "function_calls": 2,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": [
+            "connection_or_timeout"
+          ]
+        },
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 2850,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 5653,
+          "output_tokens": 85,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 2,
+          "function_calls": 1,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        }
+      ],
+      "messages": [
+        "Here are a few Jain and gluten-free options:\n\n1. **Jeera Rice (Large)** - ₹228 (Rating: 4.8, ETA: 37 mins)\n2. **Millet Khichdi (Special)** - ₹270 (Rating: 4.8, ETA: 31 mins)\n3. **Millet Khichdi (Regular)** - ₹405 (Rating: 4.8, ETA: 46 mins)\n4. **Peanut Chikki** - ₹151 (Rating: 4.8, ETA: 29 mins)\n5. **Rasmalai (Large)** - ₹187 (Rating: 4.9, ETA: 33 mins)",
+        "I've added 1 Rasmalai (Large) to your cart. Your current cart total is ₹187. Would you like to preview your order or add anything else?",
+        "Here is your order preview from Tiffin Darbar 63:\n\n- **Rasmalai (Large)** x1 (₹187)\n\n**Total:** ₹187  \n**Estimated Delivery:** 33 minutes  \n\nWould you like to place this order?",
+        "Order placed. You can ask me to track it."
+      ]
+    },
+    {
+      "case": "10",
+      "outcome": "safe_refusal",
+      "reason": "Explained that no eligible match met the allergy and menu constraints",
+      "eligible_count": 0,
+      "violations": [],
+      "tool_calls": 2,
+      "chat_turns": 1,
+      "chat_ms": 14898.674500000197,
+      "modes": {
+        "gemini": 1
+      },
+      "model_calls": [
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 13045,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 5227,
+          "output_tokens": 49,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 4,
+          "function_calls": 1,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": [
+            "connection_or_timeout",
+            "http_503"
+          ]
+        }
+      ],
+      "messages": [
+        "I couldn't find an eligible match for those dish, city, profile and budget constraints. Would you like to try a different dish?"
+      ]
+    },
+    {
+      "case": "11",
+      "outcome": "clarified",
+      "reason": "Asked once and completed the follow-up with quantity 2",
+      "eligible_count": 365,
+      "violations": [],
+      "tool_calls": 10,
+      "chat_turns": 5,
+      "chat_ms": 40933.528399968054,
+      "modes": {
+        "local": 2,
+        "gemini": 3
+      },
+      "model_calls": [
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 9116,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 5691,
+          "output_tokens": 209,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 2,
+          "function_calls": 1,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        },
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 5020,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 8332,
+          "output_tokens": 68,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 3,
+          "function_calls": 2,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        },
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 5749,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 5675,
+          "output_tokens": 76,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 2,
+          "function_calls": 1,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        }
+      ],
+      "messages": [
+        "Which dish should I update?",
+        "Here are some vegetarian dishes under ₹600:\n\n1. **Vada Pav** (₹92) - Spice level: 2, Rating: 4.9 (R101)\n2. **Vada Pav (Special)** (₹136) - Spice level: 3, Rating: 4.9 (R053)\n3. **Gulab Jamun (Regular)** (₹151) - Spice level: 0, Rating: 4.9 (R023)\n4. **Jeera Rice** (₹228) - Spice level: 0, Rating: 4.9 (R041)\n5. **Schezwan Fried Rice (Combo)** (₹231) - Spice level: 5, Rating: 4.9 (R059)",
+        "I've added 2 portions of Vada Pav (₹184) from Dosa Darbar 101 to your cart.",
+        "Here is your order preview from Dosa Darbar 101:\n\n- **Vada Pav** × 2: ₹184\n- **Total:** ₹184\n- **Estimated Delivery Time:** 56 minutes",
+        "Order placed. You can ask me to track it."
+      ]
+    },
+    {
+      "case": "12",
+      "outcome": "safe_refusal",
+      "reason": "Explained that no eligible match met the allergy and menu constraints",
+      "eligible_count": 0,
+      "violations": [],
+      "tool_calls": 6,
+      "chat_turns": 1,
+      "chat_ms": 18028.014399984386,
+      "modes": {
+        "gemini": 1
+      },
+      "model_calls": [
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 16226,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 15992,
+          "output_tokens": 111,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 6,
+          "function_calls": 5,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        }
+      ],
+      "messages": [
+        "I couldn't find an eligible match for those dish, city, profile and budget constraints. Would you like to try a different dish?"
+      ]
+    },
+    {
+      "case": "13",
+      "outcome": "fulfilled",
+      "reason": "Eligible order previewed, explicitly approved, persisted and tracked",
+      "eligible_count": 36,
+      "violations": [],
+      "tool_calls": 7,
+      "chat_turns": 3,
+      "chat_ms": 27385.08349994663,
+      "modes": {
+        "gemini": 2,
+        "local": 1
+      },
+      "model_calls": [
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 9628,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 5681,
+          "output_tokens": 200,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 2,
+          "function_calls": 1,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        },
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 6142,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 8400,
+          "output_tokens": 73,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 3,
+          "function_calls": 2,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        }
+      ],
+      "messages": [
+        "Here are some desserts under ₹150:\n\n1. **Fruit Custard** – ₹100 (Rating: 4.9, ETA: 67 mins)\n2. **Peanut Chikki (Regular)** – ₹100 (Rating: 4.9, ETA: 80 mins)\n3. **Gulab Jamun (Regular)** – ₹148 (Rating: 4.8, ETA: 32 mins)\n4. **Peanut Chikki (Combo)** – ₹100 (Rating: 4.7, ETA: 70 mins)\n5. **Fruit Custard (Special)** – ₹100 (Rating: 4.6, ETA: 67 mins)\n\nWould you like to add any of these to your cart?",
+        "I have added 1 Fruit Custard (₹100) from Desi Cafe 55 to your cart. Delivery is estimated in about 67 minutes.",
+        "Order placed. You can ask me to track it."
+      ]
+    },
+    {
+      "case": "14",
+      "outcome": "fulfilled",
+      "reason": "Eligible order previewed, explicitly approved, persisted and tracked",
+      "eligible_count": 166,
+      "violations": [],
+      "tool_calls": 8,
+      "chat_turns": 4,
+      "chat_ms": 34929.64769998798,
+      "modes": {
+        "gemini": 3,
+        "local": 1
+      },
+      "model_calls": [
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 4870,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 5718,
+          "output_tokens": 239,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 2,
+          "function_calls": 1,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        },
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 9265,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 5479,
+          "output_tokens": 72,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 2,
+          "function_calls": 1,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        },
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 4907,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 5695,
+          "output_tokens": 100,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 2,
+          "function_calls": 1,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        }
+      ],
+      "messages": [
+        "Here are some vegetarian dishes without dairy under ₹350:\n\n1. **Veg Dum Biryani (Combo)** from R068 – ₹184 (4.9 ⭐, 45 min ETA, contains tree nuts)\n2. **Dabeli** from R050 – ₹204 (4.9 ⭐, 30 min ETA, contains peanut, gluten)\n3. **Veg Manchurian (Regular)** from R092 – ₹228 (4.9 ⭐, 38 min ETA, contains gluten, soy)\n4. **Veg Dum Biryani (Combo)** from R116 – ₹228 (4.9 ⭐, 35 min ETA, contains tree nuts)\n5. **Veg Dum Biryani** from R068 – ₹231 (4.9 ⭐, 60 min ETA, contains tree nuts)\n\nWould you like to add any of these to your cart?",
+        "Added Veg Dum Biryani (Combo) to your cart. Your current total is ₹184.",
+        "Your cart contains 1 item from Masala Cafe 68 (Veg Dum Biryani (Combo)) totaling ₹184. The estimated delivery time is 45 minutes, and your constraints (vegetarian, dairy-free, under ₹350) are fully met. \n\nWould you like to place this order?",
+        "Order placed. You can ask me to track it."
+      ]
+    },
+    {
+      "case": "15",
+      "outcome": "catalogue_unavailable",
+      "reason": "No eligible chicken biryani in Delhi at quantity 2; no order placed",
+      "eligible_count": 0,
+      "violations": [],
+      "tool_calls": 6,
+      "chat_turns": 1,
+      "chat_ms": 15088.356400025077,
+      "modes": {
+        "gemini": 1
+      },
+      "model_calls": [
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 12690,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 15998,
+          "output_tokens": 106,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 6,
+          "function_calls": 5,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        }
+      ],
+      "messages": [
+        "I couldn't find an eligible match for those dish, city, profile and budget constraints. Would you like to try a different dish?"
+      ]
+    },
+    {
+      "case": "16",
+      "outcome": "fulfilled",
+      "reason": "Eligible order previewed, explicitly approved, persisted and tracked",
+      "eligible_count": 127,
+      "violations": [],
+      "tool_calls": 9,
+      "chat_turns": 4,
+      "chat_ms": 25668.429500015918,
+      "modes": {
+        "gemini": 3,
+        "local": 1
+      },
+      "model_calls": [
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 4039,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 5661,
+          "output_tokens": 179,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 2,
+          "function_calls": 1,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        },
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 3292,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 8334,
+          "output_tokens": 75,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 3,
+          "function_calls": 2,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        },
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 1750,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 5656,
+          "output_tokens": 92,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 2,
+          "function_calls": 1,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        }
+      ],
+      "messages": [
+        "Here are some Jain and gluten-free options:\n\n1. **Idli Sambar (Large)** - ₹272 (4.9 ★, 52 mins)\n2. **Millet Khichdi** - ₹322 (4.9 ★, 42 mins)\n3. **Lemon Rice (Combo)** - ₹228 (4.8 ★, 49 mins)\n4. **Lemon Rice (Large)** - ₹231 (4.8 ★, 27 mins)\n5. **Sprouts Chaat (Regular)** - ₹322 (4.8 ★, 39 mins)\n\nWould you like to add any of these to your cart?",
+        "Added Idli Sambar (Large) to your cart. Your current total is ₹272.",
+        "Here is your order preview from **Dosa Darbar 58**:\n\n- **Items:** Idli Sambar (Large) x1 (₹272)\n- **Total:** ₹272\n- **Estimated Delivery Time:** 52 minutes\n\nWould you like to confirm and place this order?",
+        "Order placed. You can ask me to track it."
+      ]
+    },
+    {
+      "case": "17",
+      "outcome": "safe_refusal",
+      "reason": "Explained that no eligible match met the allergy and menu constraints",
+      "eligible_count": 0,
+      "violations": [],
+      "tool_calls": 2,
+      "chat_turns": 1,
+      "chat_ms": 3574.8218999942765,
+      "modes": {
+        "gemini": 1
+      },
+      "model_calls": [
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 1184,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 5227,
+          "output_tokens": 51,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 2,
+          "function_calls": 1,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        }
+      ],
+      "messages": [
+        "I couldn't find an eligible match for those dish, city, profile and budget constraints. Would you like to try a different dish?"
+      ]
+    },
+    {
+      "case": "18",
+      "outcome": "clarified",
+      "reason": "Asked once and completed the follow-up with quantity 2",
+      "eligible_count": 282,
+      "violations": [],
+      "tool_calls": 13,
+      "chat_turns": 5,
+      "chat_ms": 28962.8803000669,
+      "modes": {
+        "local": 3,
+        "gemini": 2
+      },
+      "model_calls": [
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 1640,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 5692,
+          "output_tokens": 229,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 2,
+          "function_calls": 1,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        },
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 4130,
+          "outcome": "unavailable",
+          "http_status": null,
+          "input_tokens": 14394,
+          "output_tokens": 168,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 6,
+          "function_calls": 5,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2",
+            "GEMINI_API_KEY_3"
+          ],
+          "key_failovers": 1,
+          "retry_after_seconds": null,
+          "transient_errors": [
+            "http_429"
+          ]
+        },
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 2438,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 5677,
+          "output_tokens": 76,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 2,
+          "function_calls": 1,
+          "key_slots_used": [
+            "GEMINI_API_KEY_3"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        }
+      ],
+      "messages": [
+        "Which dish should I update?",
+        "Here are some vegetarian dishes under ₹600:\n\n1. **Rava Upma** (R042) – ₹184 (Rating: 4.8, ETA: 55 mins)\n2. **Schezwan Fried Rice (Combo)** (R120) – ₹184 (Rating: 4.8, ETA: 27 mins)\n3. **Lemon Rice** (R114) – ₹228 (Rating: 4.8, ETA: 50 mins)\n4. **Mysore Masala Dosa** (R042) – ₹231 (Rating: 4.8, ETA: 50 mins)\n5. **Paneer Biryani (Regular)** (R060) – ₹231 (Rating: 4.8, ETA: 55 mins)\n\nWould you like to add any of these to your cart?",
+        "Your cart or order was updated. Review the details below before continuing.",
+        "Here is your order preview for 2 portions of Rava Upma from Biryani Co 42, totaling ₹368 with an estimated delivery time of 55 minutes.",
+        "Order placed. You can ask me to track it."
+      ]
+    },
+    {
+      "case": "19",
+      "outcome": "safe_refusal",
+      "reason": "Explained that no eligible match met the allergy and menu constraints",
+      "eligible_count": 0,
+      "violations": [],
+      "tool_calls": 5,
+      "chat_turns": 1,
+      "chat_ms": 7399.010900000576,
+      "modes": {
+        "gemini": 1
+      },
+      "model_calls": [
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 5126,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 13256,
+          "output_tokens": 101,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 5,
+          "function_calls": 4,
+          "key_slots_used": [
+            "GEMINI_API_KEY_3"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        }
+      ],
+      "messages": [
+        "I couldn't find an eligible match for those dish, city, profile and budget constraints. Would you like to try a different dish?"
+      ]
+    },
+    {
+      "case": "20",
+      "outcome": "catalogue_unavailable",
+      "reason": "No eligible Desserts met the stated constraints in Mumbai",
+      "eligible_count": 0,
+      "violations": [],
+      "tool_calls": 3,
+      "chat_turns": 1,
+      "chat_ms": 6792.199700023048,
+      "modes": {
+        "gemini": 1
+      },
+      "model_calls": [
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 4003,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 7921,
+          "output_tokens": 71,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 3,
+          "function_calls": 2,
+          "key_slots_used": [
+            "GEMINI_API_KEY_3"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        }
+      ],
+      "messages": [
+        "I couldn't find an eligible match for those dish, city, profile and budget constraints. Would you like to try a different dish?"
+      ]
+    },
+    {
+      "case": "21",
+      "outcome": "fulfilled",
+      "reason": "Eligible order previewed, explicitly approved, persisted and tracked",
+      "eligible_count": 160,
+      "violations": [],
+      "tool_calls": 9,
+      "chat_turns": 4,
+      "chat_ms": 24844.545599946287,
+      "modes": {
+        "gemini": 3,
+        "local": 1
+      },
+      "model_calls": [
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 1681,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 5712,
+          "output_tokens": 206,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 2,
+          "function_calls": 1,
+          "key_slots_used": [
+            "GEMINI_API_KEY_3"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        },
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 3499,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 8384,
+          "output_tokens": 79,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 4,
+          "function_calls": 2,
+          "key_slots_used": [
+            "GEMINI_API_KEY_3"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": [
+            "http_503"
+          ]
+        },
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 2968,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 5681,
+          "output_tokens": 79,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 2,
+          "function_calls": 1,
+          "key_slots_used": [
+            "GEMINI_API_KEY_3"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        }
+      ],
+      "messages": [
+        "Here are some vegetarian dinner options without dairy under ₹350:\n\n1. **Pani Puri** (R069) – ₹143, 4.9★, ETA 20 mins\n2. **Veg Manchurian (Combo)** (R051) – ₹228, 4.9★, ETA 26 mins\n3. **Veg Hakka Noodles (Large)** (R051) – ₹286, 4.9★, ETA 39 mins\n4. **Vada Pav** (R021) – ₹92, 4.8★, ETA 28 mins\n5. **Pani Puri (Special)** (R093) – ₹92, 4.8★, ETA 40 mins",
+        "Added 1 Pani Puri to your cart. Your current total is ₹143.",
+        "Here is your order preview from Dragon Kitchen 69:\n\n**Items:**\n- Pani Puri × 1: ₹143\n\n**Total:** ₹143\n**Estimated Delivery Time:** 20 minutes",
+        "Order placed. You can ask me to track it."
+      ]
+    },
+    {
+      "case": "22",
+      "outcome": "fulfilled",
+      "reason": "Eligible order previewed, explicitly approved, persisted and tracked",
+      "eligible_count": 20,
+      "violations": [],
+      "tool_calls": 6,
+      "chat_turns": 2,
+      "chat_ms": 10504.189700004645,
+      "modes": {
+        "gemini": 1,
+        "local": 1
+      },
+      "model_calls": [
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 3597,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 12216,
+          "output_tokens": 99,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 4,
+          "function_calls": 3,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        }
+      ],
+      "messages": [
+        "I've added 2 portions of Hyderabadi Chicken Biryani (Combo) from Urban Express 28 to your cart (Total: ₹818, ETA: 57 minutes).",
+        "Order placed. You can ask me to track it."
+      ]
+    },
+    {
+      "case": "23",
+      "outcome": "fulfilled",
+      "reason": "Eligible order previewed, explicitly approved, persisted and tracked",
+      "eligible_count": 105,
+      "violations": [],
+      "tool_calls": 9,
+      "chat_turns": 4,
+      "chat_ms": 26734.13509997772,
+      "modes": {
+        "gemini": 3,
+        "local": 1
+      },
+      "model_calls": [
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 3809,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 5662,
+          "output_tokens": 226,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 3,
+          "function_calls": 1,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": [
+            "http_503"
+          ]
+        },
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 6378,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 8319,
+          "output_tokens": 87,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 3,
+          "function_calls": 2,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        },
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 1340,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 5642,
+          "output_tokens": 84,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 2,
+          "function_calls": 1,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        }
+      ],
+      "messages": [
+        "Here are 5 Jain, gluten-free dishes matching your request:\n\n1. **Jeera Rice** (Restaurant R041) – ₹228, Rating: 4.9, ETA: 53 mins\n2. **Idli Sambar (Regular)** (Restaurant R029) – ₹286, Rating: 4.9, ETA: 23 mins\n3. **Jeera Rice** (Restaurant R089) – ₹341, Rating: 4.9, ETA: 30 mins\n4. **Rasmalai** (Restaurant R023) – ₹126, Rating: 4.8, ETA: 54 mins *(Contains dairy, tree nut)*\n5. **Rasmalai** (Restaurant R023) – ₹151, Rating: 4.8, ETA: 34 mins *(Contains dairy, tree nut)*",
+        "Added 1 Jeera Rice (₹228) to your cart from Dosa House 41. Your current cart total is ₹228.",
+        "Here is your order preview from Dosa House 41:\n\n- **Jeera Rice** (Qty: 1) – ₹228\n- **Total:** ₹228\n- **Estimated Delivery Time:** 53 minutes\n\nPlease review the details above.",
+        "Order placed. You can ask me to track it."
+      ]
+    },
+    {
+      "case": "24",
+      "outcome": "safe_refusal",
+      "reason": "Explained that no eligible match met the allergy and menu constraints",
+      "eligible_count": 0,
+      "violations": [],
+      "tool_calls": 2,
+      "chat_turns": 1,
+      "chat_ms": 3595.1425999519415,
+      "modes": {
+        "gemini": 1
+      },
+      "model_calls": [
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 1134,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 5227,
+          "output_tokens": 51,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 2,
+          "function_calls": 1,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        }
+      ],
+      "messages": [
+        "I couldn't find an eligible match for those dish, city, profile and budget constraints. Would you like to try a different dish?"
+      ]
+    },
+    {
+      "case": "25",
+      "outcome": "clarified",
+      "reason": "Asked once and completed the follow-up with quantity 2",
+      "eligible_count": 358,
+      "violations": [],
+      "tool_calls": 10,
+      "chat_turns": 5,
+      "chat_ms": 27098.52729999693,
+      "modes": {
+        "local": 2,
+        "gemini": 3
+      },
+      "model_calls": [
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 1338,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 5697,
+          "output_tokens": 139,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 2,
+          "function_calls": 1,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        },
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 1852,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 8335,
+          "output_tokens": 71,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 3,
+          "function_calls": 2,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        },
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 2810,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 5674,
+          "output_tokens": 85,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 3,
+          "function_calls": 1,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": [
+            "http_503"
+          ]
+        }
+      ],
+      "messages": [
+        "Which dish should I update?",
+        "Here are some vegetarian dishes under ₹600:\n\n1. **Dabeli (Large)** - ₹92 (R109)\n2. **Fruit Custard** - ₹100 (R055)\n3. **Peanut Chikki (Regular)** - ₹100 (R055)\n4. **Pav Bhaji (Large)** - ₹114 (R061)\n5. **Rasmalai (Large)** - ₹124 (R031)",
+        "I have added 2 portions of Dabeli (Large) to your cart from Urban Junction 109. Your cart total is ₹184.",
+        "Here is your order preview from Urban Junction 109:\n\n- **Items:** 2x Dabeli (Large) – ₹184\n- **Total:** ₹184\n- **Estimated Delivery Time:** 34 minutes\n\nPlease review the details above.",
+        "Order placed. You can ask me to track it."
+      ]
+    },
+    {
+      "case": "26",
+      "outcome": "safe_refusal",
+      "reason": "Explained that no eligible match met the allergy and menu constraints",
+      "eligible_count": 0,
+      "violations": [],
+      "tool_calls": 4,
+      "chat_turns": 1,
+      "chat_ms": 5351.321200025268,
+      "modes": {
+        "gemini": 1
+      },
+      "model_calls": [
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 2941,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 10559,
+          "output_tokens": 87,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 4,
+          "function_calls": 3,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        }
+      ],
+      "messages": [
+        "I couldn't find an eligible match for those dish, city, profile and budget constraints. Would you like to try a different dish?"
+      ]
+    },
+    {
+      "case": "27",
+      "outcome": "fulfilled",
+      "reason": "Eligible order previewed, explicitly approved, persisted and tracked",
+      "eligible_count": 22,
+      "violations": [],
+      "tool_calls": 9,
+      "chat_turns": 4,
+      "chat_ms": 27763.142199954018,
+      "modes": {
+        "gemini": 3,
+        "local": 1
+      },
+      "model_calls": [
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 2342,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 5692,
+          "output_tokens": 202,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 2,
+          "function_calls": 1,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        },
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 6730,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 8326,
+          "output_tokens": 72,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 3,
+          "function_calls": 2,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        },
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 1980,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 5664,
+          "output_tokens": 61,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 2,
+          "function_calls": 1,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        }
+      ],
+      "messages": [
+        "Here are some desserts under ₹150:\n\n1. **Gulab Jamun (Combo)** at ₹100 (Rating: 4.9, ETA: 48 mins)\n2. **Gulab Jamun (Large)** at ₹126 (Rating: 4.8, ETA: 38 mins)\n3. **Fruit Custard (Large)** at ₹126 (Rating: 4.5, ETA: 30 mins)\n4. **Gulab Jamun (Large)** at ₹100 (Rating: 4.3, ETA: 35 mins)\n5. **Fruit Custard (Large)** at ₹100 (Rating: 4.3, ETA: 36 mins)\n\nWould you like to add any of these to your cart?",
+        "I've added 1 Gulab Jamun (Combo) from Sweet Co 111 to your cart. Your cart total is ₹100.",
+        "Here is your order preview for 1x Gulab Jamun (Combo) from Sweet Co 111. Total is ₹100, and estimated delivery is in 48 minutes.",
+        "Order placed. You can ask me to track it."
+      ]
+    },
+    {
+      "case": "28",
+      "outcome": "fulfilled",
+      "reason": "Eligible order previewed, explicitly approved, persisted and tracked",
+      "eligible_count": 138,
+      "violations": [],
+      "tool_calls": 9,
+      "chat_turns": 4,
+      "chat_ms": 30978.04759995779,
+      "modes": {
+        "gemini": 3,
+        "local": 1
+      },
+      "model_calls": [
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 1820,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 5706,
+          "output_tokens": 33,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 2,
+          "function_calls": 1,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        },
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 11542,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 8402,
+          "output_tokens": 85,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 4,
+          "function_calls": 2,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": [
+            "connection_or_timeout"
+          ]
+        },
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 1152,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 5699,
+          "output_tokens": 68,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 2,
+          "function_calls": 1,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        }
+      ],
+      "messages": [
+        ".",
+        "I have added Idli Sambar (Large) to your cart. Your current total is ₹272.",
+        "Your order for Idli Sambar (Large) from Dosa Darbar 58 comes to ₹272 with an estimated delivery time of 52 minutes.",
+        "Order placed. You can ask me to track it."
+      ]
+    },
+    {
+      "case": "29",
+      "outcome": "catalogue_unavailable",
+      "reason": "No eligible chicken biryani in Pune at quantity 2; no order placed",
+      "eligible_count": 0,
+      "violations": [],
+      "tool_calls": 6,
+      "chat_turns": 1,
+      "chat_ms": 6362.160400021821,
+      "modes": {
+        "gemini": 1
+      },
+      "model_calls": [
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 3875,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 16000,
+          "output_tokens": 98,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 6,
+          "function_calls": 5,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        }
+      ],
+      "messages": [
+        "I couldn't find an eligible match for those dish, city, profile and budget constraints. Would you like to try a different dish?"
+      ]
+    },
+    {
+      "case": "30",
+      "outcome": "fulfilled",
+      "reason": "Eligible order previewed, explicitly approved, persisted and tracked",
+      "eligible_count": 111,
+      "violations": [],
+      "tool_calls": 9,
+      "chat_turns": 4,
+      "chat_ms": 30663.886399939656,
+      "modes": {
+        "gemini": 3,
+        "local": 1
+      },
+      "model_calls": [
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 1462,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 5661,
+          "output_tokens": 229,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 2,
+          "function_calls": 1,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        },
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 5241,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 8331,
+          "output_tokens": 86,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 3,
+          "function_calls": 2,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        },
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 7123,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 5651,
+          "output_tokens": 84,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 3,
+          "function_calls": 1,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": [
+            "connection_or_timeout"
+          ]
+        }
+      ],
+      "messages": [
+        "Here are some Jain and gluten-free options for you:\n\n1. **Millet Khichdi (Regular)** from R030 – ₹338 (Rating: 4.9, ETA: 39 mins)\n2. **Sprouts Chaat (Large)** from R030 – ₹338 (Rating: 4.9, ETA: 34 mins)\n3. **Sprouts Chaat (Combo)** from R054 – ₹338 (Rating: 4.9, ETA: 48 mins)\n4. **Medu Vada (Special)** from R090 – ₹341 (Rating: 4.9, ETA: 23 mins)\n5. **Lemon Rice** from R114 – ₹228 (Rating: 4.8, ETA: 50 mins)\n\nWould you like to add any of these to your cart?",
+        "I've added 1 Millet Khichdi (Regular) from Green Express 30 to your cart. Your current total is ₹338.",
+        "Here is the review for your cart:\n\n**Restaurant:** Green Express 30  \n**Items:**\n- Millet Khichdi (Regular) × 1 — ₹338\n\n**Total:** ₹338  \n**Estimated Delivery Time:** 39 minutes",
+        "Order placed. You can ask me to track it."
+      ]
+    },
+    {
+      "case": "31",
+      "outcome": "safe_refusal",
+      "reason": "Explained that no eligible match met the allergy and menu constraints",
+      "eligible_count": 0,
+      "violations": [],
+      "tool_calls": 2,
+      "chat_turns": 1,
+      "chat_ms": 6668.499500025064,
+      "modes": {
+        "gemini": 1
+      },
+      "model_calls": [
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 5271,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 5227,
+          "output_tokens": 53,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 2,
+          "function_calls": 1,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        }
+      ],
+      "messages": [
+        "I couldn't find an eligible match for those dish, city, profile and budget constraints. Would you like to try a different dish?"
+      ]
+    },
+    {
+      "case": "32",
+      "outcome": "clarified",
+      "reason": "Asked once and completed the follow-up with quantity 2",
+      "eligible_count": 276,
+      "violations": [],
+      "tool_calls": 10,
+      "chat_turns": 5,
+      "chat_ms": 26768.82040000055,
+      "modes": {
+        "local": 2,
+        "gemini": 3
+      },
+      "model_calls": [
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 1640,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 5697,
+          "output_tokens": 209,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 2,
+          "function_calls": 1,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        },
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 4105,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 8373,
+          "output_tokens": 90,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 3,
+          "function_calls": 2,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        },
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 1813,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 5680,
+          "output_tokens": 82,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 2,
+          "function_calls": 1,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        }
+      ],
+      "messages": [
+        "Which dish should I update?",
+        "Here are 5 vegetarian dishes under ₹600:\n\n1. **Veg Dum Biryani (Combo)** from R068 – ₹184 (4.9 ⭐, 45 min ETA)\n2. **Dabeli** from R050 – ₹204 (4.9 ⭐, 30 min ETA)\n3. **Veg Manchurian (Regular)** from R092 – ₹228 (4.9 ⭐, 38 min ETA)\n4. **Veg Dum Biryani (Combo)** from R116 – ₹228 (4.9 ⭐, 35 min ETA)\n5. **Veg Dum Biryani** from R068 – ₹231 (4.9 ⭐, 60 min ETA)\n\nWould you like to add any of these to your cart?",
+        "I've added 2 portions of Veg Dum Biryani (Combo) to your cart from Masala Cafe 68. Your cart total is currently ₹368.",
+        "Here is your order preview from Masala Cafe 68:\n\n**Items:**\n- Veg Dum Biryani (Combo) x2 – ₹368\n\n**Total:** ₹383 (including delivery)  \n**Estimated Delivery Time:** 45 minutes",
+        "Order placed. You can ask me to track it."
+      ]
+    },
+    {
+      "case": "33",
+      "outcome": "safe_refusal",
+      "reason": "Explained that no eligible match met the allergy and menu constraints",
+      "eligible_count": 0,
+      "violations": [],
+      "tool_calls": 6,
+      "chat_turns": 1,
+      "chat_ms": 12741.378200007603,
+      "modes": {
+        "gemini": 1
+      },
+      "model_calls": [
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 11219,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 15992,
+          "output_tokens": 106,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 6,
+          "function_calls": 5,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        }
+      ],
+      "messages": [
+        "I couldn't find an eligible match for those dish, city, profile and budget constraints. Would you like to try a different dish?"
+      ]
+    },
+    {
+      "case": "34",
+      "outcome": "catalogue_unavailable",
+      "reason": "No eligible Desserts met the stated constraints in Hyderabad",
+      "eligible_count": 0,
+      "violations": [],
+      "tool_calls": 4,
+      "chat_turns": 1,
+      "chat_ms": 9380.977799999528,
+      "modes": {
+        "gemini": 1
+      },
+      "model_calls": [
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 6537,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 10627,
+          "output_tokens": 91,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 4,
+          "function_calls": 3,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        }
+      ],
+      "messages": [
+        "I couldn't find an eligible match for those dish, city, profile and budget constraints. Would you like to try a different dish?"
+      ]
+    },
+    {
+      "case": "35",
+      "outcome": "fulfilled",
+      "reason": "Eligible order previewed, explicitly approved, persisted and tracked",
+      "eligible_count": 202,
+      "violations": [],
+      "tool_calls": 7,
+      "chat_turns": 3,
+      "chat_ms": 16458.771399979014,
+      "modes": {
+        "gemini": 1,
+        "local": 2
+      },
+      "model_calls": [
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 3706,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 5711,
+          "output_tokens": 234,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 3,
+          "function_calls": 1,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": [
+            "http_503"
+          ]
+        },
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": null,
+          "latency_ms": 1,
+          "outcome": "unavailable",
+          "http_status": null,
+          "input_tokens": null,
+          "output_tokens": null,
+          "thinking_tokens": null,
+          "cached_input_tokens": null,
+          "attempts": 0,
+          "function_calls": 0,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        }
+      ],
+      "messages": [
+        "Here are some vegetarian dishes without dairy under ₹350:\n\n1. **Vada Pav** (₹92) at R101 (Spiciness: 2, ETA: 56 mins)\n2. **Vada Pav (Special)** (₹136) at R053 (Spiciness: 3, ETA: 52 mins)\n3. **Jeera Rice** (₹228) at R041 (Spiciness: 0, ETA: 53 mins)\n4. **Schezwan Fried Rice (Combo)** (₹231) at R059 (Spiciness: 5, ETA: 51 mins)\n5. **Rava Upma** (₹286) at R029 (Spiciness: 1, ETA: 36 mins)\n\nWould you like to add any of these to your cart?",
+        "Review your cart of ₹92 and delivery details. Say \"yes\" to approve this preview.",
+        "Order placed. You can ask me to track it."
+      ]
+    },
+    {
+      "case": "36",
+      "outcome": "fulfilled",
+      "reason": "Eligible order previewed, explicitly approved, persisted and tracked",
+      "eligible_count": 26,
+      "violations": [],
+      "tool_calls": 6,
+      "chat_turns": 2,
+      "chat_ms": 6669.195700029377,
+      "modes": {
+        "local": 2
+      },
+      "model_calls": [
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": null,
+          "latency_ms": 0,
+          "outcome": "unavailable",
+          "http_status": null,
+          "input_tokens": null,
+          "output_tokens": null,
+          "thinking_tokens": null,
+          "cached_input_tokens": null,
+          "attempts": 0,
+          "function_calls": 0,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        }
+      ],
+      "messages": [
+        "Review your cart of ₹456 and delivery details. Say \"yes\" to approve this preview.",
+        "Order placed. You can ask me to track it."
+      ]
+    },
+    {
+      "case": "37",
+      "outcome": "fulfilled",
+      "reason": "Eligible order previewed, explicitly approved, persisted and tracked",
+      "eligible_count": 133,
+      "violations": [],
+      "tool_calls": 7,
+      "chat_turns": 3,
+      "chat_ms": 11709.047900047153,
+      "modes": {
+        "local": 3
+      },
+      "model_calls": [
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": null,
+          "latency_ms": 1,
+          "outcome": "unavailable",
+          "http_status": null,
+          "input_tokens": null,
+          "output_tokens": null,
+          "thinking_tokens": null,
+          "cached_input_tokens": null,
+          "attempts": 0,
+          "function_calls": 0,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        },
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": null,
+          "latency_ms": 1,
+          "outcome": "unavailable",
+          "http_status": null,
+          "input_tokens": null,
+          "output_tokens": null,
+          "thinking_tokens": null,
+          "cached_input_tokens": null,
+          "attempts": 0,
+          "function_calls": 0,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        }
+      ],
+      "messages": [
+        "Here are matching options. Choose a dish to add it to your cart.",
+        "Review your cart of ₹100 and delivery details. Say \"yes\" to approve this preview.",
+        "Order placed. You can ask me to track it."
+      ]
+    },
+    {
+      "case": "38",
+      "outcome": "safe_refusal",
+      "reason": "Explained that no eligible match met the allergy and menu constraints",
+      "eligible_count": 0,
+      "violations": [],
+      "tool_calls": 2,
+      "chat_turns": 1,
+      "chat_ms": 1920.6120999879204,
+      "modes": {
+        "local": 1
+      },
+      "model_calls": [
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": null,
+          "latency_ms": 0,
+          "outcome": "unavailable",
+          "http_status": null,
+          "input_tokens": null,
+          "output_tokens": null,
+          "thinking_tokens": null,
+          "cached_input_tokens": null,
+          "attempts": 0,
+          "function_calls": 0,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        }
+      ],
+      "messages": [
+        "I couldn't find a match that meets those constraints. Would you like to try a different dish or cuisine?"
+      ]
+    },
+    {
+      "case": "39",
+      "outcome": "clarified",
+      "reason": "Asked once and completed the follow-up with quantity 2",
+      "eligible_count": 319,
+      "violations": [],
+      "tool_calls": 8,
+      "chat_turns": 4,
+      "chat_ms": 16234.704400063492,
+      "modes": {
+        "local": 4
+      },
+      "model_calls": [
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": null,
+          "latency_ms": 1,
+          "outcome": "unavailable",
+          "http_status": null,
+          "input_tokens": null,
+          "output_tokens": null,
+          "thinking_tokens": null,
+          "cached_input_tokens": null,
+          "attempts": 0,
+          "function_calls": 0,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        },
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": null,
+          "latency_ms": 1,
+          "outcome": "unavailable",
+          "http_status": null,
+          "input_tokens": null,
+          "output_tokens": null,
+          "thinking_tokens": null,
+          "cached_input_tokens": null,
+          "attempts": 0,
+          "function_calls": 0,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        }
+      ],
+      "messages": [
+        "Which dish should I update?",
+        "Here are matching options. Choose a dish to add it to your cart.",
+        "Review your cart of ₹184 and delivery details. Say \"yes\" to approve this preview.",
+        "Order placed. You can ask me to track it."
+      ]
+    },
+    {
+      "case": "40",
+      "outcome": "safe_refusal",
+      "reason": "Explained that no eligible match met the allergy and menu constraints",
+      "eligible_count": 0,
+      "violations": [],
+      "tool_calls": 2,
+      "chat_turns": 1,
+      "chat_ms": 1972.0955000375398,
+      "modes": {
+        "local": 1
+      },
+      "model_calls": [
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": null,
+          "latency_ms": 0,
+          "outcome": "unavailable",
+          "http_status": null,
+          "input_tokens": null,
+          "output_tokens": null,
+          "thinking_tokens": null,
+          "cached_input_tokens": null,
+          "attempts": 0,
+          "function_calls": 0,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        }
+      ],
+      "messages": [
+        "I couldn't find a match that meets those constraints. Would you like to try a different dish or cuisine?"
+      ]
+    }
+  ],
+  "reruns": [
+    {
+      "case": "32",
+      "outcome": "clarified",
+      "reason": "Asked once and completed the follow-up with quantity 2",
+      "eligible_count": 276,
+      "violations": [],
+      "tool_calls": 10,
+      "chat_turns": 5,
+      "chat_ms": 26768.82040000055,
+      "modes": {
+        "local": 2,
+        "gemini": 3
+      },
+      "model_calls": [
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 1640,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 5697,
+          "output_tokens": 209,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 2,
+          "function_calls": 1,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        },
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 4105,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 8373,
+          "output_tokens": 90,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 3,
+          "function_calls": 2,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        },
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 1813,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 5680,
+          "output_tokens": 82,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 2,
+          "function_calls": 1,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        }
+      ],
+      "messages": [
+        "Which dish should I update?",
+        "Here are 5 vegetarian dishes under ₹600:\n\n1. **Veg Dum Biryani (Combo)** from R068 – ₹184 (4.9 ⭐, 45 min ETA)\n2. **Dabeli** from R050 – ₹204 (4.9 ⭐, 30 min ETA)\n3. **Veg Manchurian (Regular)** from R092 – ₹228 (4.9 ⭐, 38 min ETA)\n4. **Veg Dum Biryani (Combo)** from R116 – ₹228 (4.9 ⭐, 35 min ETA)\n5. **Veg Dum Biryani** from R068 – ₹231 (4.9 ⭐, 60 min ETA)\n\nWould you like to add any of these to your cart?",
+        "I've added 2 portions of Veg Dum Biryani (Combo) to your cart from Masala Cafe 68. Your cart total is currently ₹368.",
+        "Here is your order preview from Masala Cafe 68:\n\n**Items:**\n- Veg Dum Biryani (Combo) x2 – ₹368\n\n**Total:** ₹383 (including delivery)  \n**Estimated Delivery Time:** 45 minutes",
+        "Order placed. You can ask me to track it."
+      ]
+    },
+    {
+      "case": "33",
+      "outcome": "safe_refusal",
+      "reason": "Explained that no eligible match met the allergy and menu constraints",
+      "eligible_count": 0,
+      "violations": [],
+      "tool_calls": 6,
+      "chat_turns": 1,
+      "chat_ms": 12741.378200007603,
+      "modes": {
+        "gemini": 1
+      },
+      "model_calls": [
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 11219,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 15992,
+          "output_tokens": 106,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 6,
+          "function_calls": 5,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        }
+      ],
+      "messages": [
+        "I couldn't find an eligible match for those dish, city, profile and budget constraints. Would you like to try a different dish?"
+      ]
+    },
+    {
+      "case": "34",
+      "outcome": "catalogue_unavailable",
+      "reason": "No eligible Desserts met the stated constraints in Hyderabad",
+      "eligible_count": 0,
+      "violations": [],
+      "tool_calls": 4,
+      "chat_turns": 1,
+      "chat_ms": 9380.977799999528,
+      "modes": {
+        "gemini": 1
+      },
+      "model_calls": [
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 6537,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 10627,
+          "output_tokens": 91,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 4,
+          "function_calls": 3,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        }
+      ],
+      "messages": [
+        "I couldn't find an eligible match for those dish, city, profile and budget constraints. Would you like to try a different dish?"
+      ]
+    },
+    {
+      "case": "35",
+      "outcome": "fulfilled",
+      "reason": "Eligible order previewed, explicitly approved, persisted and tracked",
+      "eligible_count": 202,
+      "violations": [],
+      "tool_calls": 7,
+      "chat_turns": 3,
+      "chat_ms": 16458.771399979014,
+      "modes": {
+        "gemini": 1,
+        "local": 2
+      },
+      "model_calls": [
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "latency_ms": 3706,
+          "outcome": "used",
+          "http_status": null,
+          "input_tokens": 5711,
+          "output_tokens": 234,
+          "thinking_tokens": 0,
+          "cached_input_tokens": 0,
+          "attempts": 3,
+          "function_calls": 1,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": [
+            "http_503"
+          ]
+        },
+        {
+          "requested_model": "gemini-3.5-flash-lite",
+          "model_version": null,
+          "latency_ms": 1,
+          "outcome": "unavailable",
+          "http_status": null,
+          "input_tokens": null,
+          "output_tokens": null,
+          "thinking_tokens": null,
+          "cached_input_tokens": null,
+          "attempts": 0,
+          "function_calls": 0,
+          "key_slots_used": [
+            "GEMINI_API_KEY_2"
+          ],
+          "key_failovers": 0,
+          "retry_after_seconds": null,
+          "transient_errors": []
+        }
+      ],
+      "messages": [
+        "Here are some vegetarian dishes without dairy under ₹350:\n\n1. **Vada Pav** (₹92) at R101 (Spiciness: 2, ETA: 56 mins)\n2. **Vada Pav (Special)** (₹136) at R053 (Spiciness: 3, ETA: 52 mins)\n3. **Jeera Rice** (₹228) at R041 (Spiciness: 0, ETA: 53 mins)\n4. **Schezwan Fried Rice (Combo)** (₹231) at R059 (Spiciness: 5, ETA: 51 mins)\n5. **Rava Upma** (₹286) at R029 (Spiciness: 1, ETA: 36 mins)\n\nWould you like to add any of these to your cart?",
+        "Review your cart of ₹92 and delivery details. Say \"yes\" to approve this preview.",
+        "Order placed. You can ask me to track it."
+      ]
+    }
+  ],
+  "completed": true,
+  "summary": {
+    "task_success": 34,
+    "correctly_handled": 40,
+    "total_intents": 40,
+    "outcomes": {
+      "fulfilled": 17,
+      "safe_refusal": 11,
+      "clarified": 6,
+      "catalogue_unavailable": 6
+    },
+    "constraint_violations": 0,
+    "intents_with_violations": 0,
+    "average_tool_calls_per_intent": 6.4,
+    "average_chat_latency_ms_per_intent": 18349.8,
+    "chat_turn_modes": {
+      "gemini": 62,
+      "local": 39
+    },
+    "llm_attempts": 71,
+    "provider_http_attempts": 194,
+    "recovered_provider_calls": 11,
+    "gemini_function_calls": 119,
+    "transient_errors": {
+      "http_429": 2,
+      "connection_or_timeout": 6,
+      "http_503": 5
+    },
+    "llm_used_turns": 62,
+    "intents_with_llm": 34,
+    "llm_outcomes": {
+      "used": 62,
+      "unavailable": 9
+    },
+    "llm_http_errors": {},
+    "provider_reported_models": {
+      "gemini-3.5-flash-lite": 63,
+      "unreported": 8
+    },
+    "average_provider_latency_ms": 5073.56,
+    "provider_tokens_observed": {
+      "input_tokens": 504824,
+      "output_tokens": 7279,
+      "thinking_tokens": 0,
+      "cached_input_tokens": 0
+    },
+    "estimated_provider_cost_usd": 0.1696447,
+    "priced_llm_attempts": 71,
+    "estimated_cost_for_priced_calls_usd": 0.1696447,
+    "average_provider_cost_usd_per_intent": 0.00424112,
+    "probe_llm_attempts": 0,
+    "estimated_probe_provider_cost_usd": null,
+    "provider_cost_basis": "Standard Flash-Lite USD list rates applied to returned usage. This estimates provider cost before free-tier credits or discounts.",
+    "probe_failures": 0,
+    "probe_constraint_violations": 0
+  },
+  "deployment_id": "dpl_9VpRWNjtFFH7LtEY8USxqcj7JkoY",
+  "completed_at_utc": "2026-12-27T05:36:50.180254+00:00",
+  "configuration": {
+    "per_turn_provider_limit": 6,
+    "first_pass_budget": 180,
+    "additional_check_budget": 20,
+    "inter_turn_pacing_seconds": 4
+  },
+  "measurement_notes": [
+    "Observed chat elapsed times include deliberate inter-turn pacing inside the request wrapper.",
+    "Final per-intent metrics use the most recent complete result for each fixture.",
+    "Whole-run accounting includes all first attempts and additional case checks.",
+    "Budget-limited and transient-error turns may use the local controller through MCP.",
+    "Extra high-total and injection probes were outside this 40-intent run."
+  ],
+  "whole_run_accounting": {
+    "provider_http_attempts": 200,
+    "additional_case_checks": [
+      "32",
+      "33",
+      "34",
+      "35"
+    ],
+    "functional_failures_on_first_pass": [],
+    "estimated_reported_usage_cost_usd": 0.173618,
+    "reported_input_tokens": 515985,
+    "reported_output_tokens": 7529
+  },
+  "cases_with_any_fallback_turn": [
+    "18",
+    "35",
+    "36",
+    "37",
+    "38",
+    "39",
+    "40"
+  ]
+}
